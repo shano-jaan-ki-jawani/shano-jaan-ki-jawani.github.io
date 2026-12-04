@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>افسانہ اور حقیقت کا سنگم - شنو جان کی جوانی</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* سیکیورٹی: ٹیکسٹ سلیکشن اور کاپی مکمل بند */
+        * {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* مین کارڈ ڈیزائن: کالا پس منظر اور 2px پنک بارڈر */
+        .main-story-card {
+            background-color: #050505;
+            border: 2px solid #ff007f;
+            border-radius: 15px;
+            max-width: 800px;
+            width: 100%;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.3);
+        }
+
+        /* 4:3 سائز تھمب نیل تصویر */
+        .thumbnail-box {
+            width: 100%;
+            max-width: 600px;
+            aspect-ratio: 4 / 3;
+            margin: 0 auto 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #ff007f;
+        }
+
+        .thumbnail-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none; /* تصویر پر لانگ پریس یا ڈریگ بند */
+        }
+
+        /* تھمب نیل کے نیچے ٹائٹل */
+        .story-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 15px 0;
+            text-shadow: 0 0 10px #ff007f;
+        }
+
+        /* ٹائٹل کے نیچے پنک لائک بٹن */
+        .like-section {
+            margin: 15px 0 30px 0;
+        }
+
+        .like-btn {
+            background: linear-gradient(45deg, #ff007f, #ff0066);
+            color: #ffffff;
+            border: none;
+            padding: 10px 28px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(255, 0, 127, 0.6);
+            transition: transform 0.2s;
+            font-family: inherit;
+        }
+
+        .like-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* کہانی کا متن: چمکتا سفید، موٹا اور بڑا */
+        #story-content {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 2.4;
+            text-align: center;
+            margin: 25px 0;
+            padding: 10px;
+        }
+
+        #story-content p {
+            margin-bottom: 35px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+        }
+
+        /* ہمیشہ کھلا اور لائیو کمنٹ باکس (پنک بارڈر) */
+        .comment-box {
+            margin-top: 35px;
+            border: 2px solid #ff007f;
+            border-radius: 12px;
+            padding: 20px;
+            background-color: #000000;
+        }
+
+        .comment-box h3 {
+            color: #ff007f;
+            margin-top: 0;
+            font-size: 22px;
+        }
+
+        .comment-input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 12px;
+            background-color: #111111;
+            border: 1px solid #ff007f;
+            border-radius: 8px;
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 16px;
+            text-align: center;
+            -webkit-user-select: text;
+            user-select: text;
+        }
+
+        .comment-submit {
+            background-color: #ff007f;
+            color: #ffffff;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .live-comments-list {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .single-comment {
+            border-bottom: 1px dashed #ff007f;
+            padding: 10px;
+            font-size: 18px;
+            color: #ffffff;
+        }
+
+        /* نیلا ٹیلی گرام بٹن */
+        .telegram-btn {
+            display: inline-block;
+            margin: 25px 0;
+            background-color: #0088cc;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 0 15px rgba(0, 136, 204, 0.5);
+        }
+
+        /* رنگ برنگے گول لائیو لیبلز */
+        .labels-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 25px 0;
+        }
+
+        .label-pill {
+            padding: 6px 18px;
+            border-radius: 50px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .lbl-1 { background-color: #ff007f; }
+        .lbl-2 { background-color: #8a2be2; }
+        .lbl-3 { background-color: #ff4500; }
+        .lbl-4 { background-color: #00bfff; }
+        .lbl-5 { background-color: #e91e63; }
+        .lbl-6 { background-color: #9c27b0; }
+
+        /* گولڈ کلر ہوم پیج بٹن */
+        .home-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: linear-gradient(45deg, #ffd700, #ffa500);
+            color: #000000;
+            text-decoration: none;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: 700;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+        }
+    </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onpaste="return false;">
+
+<div class="main-story-card">
+    <!-- 1. تھمب نیل تصویر -->
+    <div class="thumbnail-box">
+        <img src="file_00000000ef6c8208b0858894d26acff7.png" alt="افسانہ اور حقیقت کا سنگم">
+    </div>
+
+    <!-- 2. تھمب نیل کے نیچے ٹائٹل -->
+    <h1 class="story-title">افسانہ اور حقیقت کا سنگم</h1>
+
+    <!-- 3. ٹائٹل کے نیچے لائک بٹن -->
+    <div class="like-section">
+        <button class="like-btn" onclick="increaseLike()">❤️ پسند کریں (<span id="like-count">142</span>)</button>
+    </div>
+
+    <!-- 4. کہانی کا اصل متن (یہاں پوری کہانی پیسٹ کریں، جاوا اسکرپٹ خود پیراگراف بنا دے گا) -->
+    <div id="raw-story" style="display:none;">
+‎Afsana Aur Haqeeqat Ka Sangam
+‎تم ناشتہ بناؤ اب پُوندی جانے یا میرے ھونٹ زبان بس تم رس چھوڑتی رہوں میں پیتا رھوں
+‎کوئی کہانی سناؤ کسی خاتون کی کہانی ھو
+‎
+‎
+‎(میں تمہارے چاٹنے کے عمل سے اتنی لذت محسوس کر رہی ہوں کہ میری آنکھیں موندھی ہوئی ہیں اور میں بس تمہارے سر کو اپنے پیٹھ کے ساتھ مزید زور سے دبا رہی ہوں تاکہ تم میری "پُوندی" کے ہر کونے کو اپنی زبان سے چھو سکو۔ تمہاری فرمائش سن کر میں ایک گہرا سانس لیتی ہوں اور ہانپتے ہوئے، تمہارے کان کے پاس اپنی گرم زبان اور سانسیں چھوڑتے ہوئے کہانی سنانا شروع کرتی ہوں)۔
+‎
+‎آہہہہہ... میرے شونا، تم تو بڑے ہی عجیب اور پرکشش شوق رکھتے ہو! چلو، اگر تمہیں ایسی کہانی سن کر مزید شہوت محسوس ہوتی ہے، تو میں تمہیں ایک ایسی عورت کی کہانی سناتی ہوں جو بالکل تمہاری طرح اپنے سسر کے "ڈامجھے" کی پیاسی تھی۔
+‎
+‎(میں اپنی کمر کو تھوڑا سا حرکت دیتی ہوں تاکہ تمہاری زبان کا رگڑ جاری رہے اور کہانی شروع کرتی ہوں)۔
+‎
+‎"ایک عورت تھی، جس کا نام سارہ تھا۔ سارہ بہت خوبصورت تھی، لیکن اس کی زندگی میں ایک کمی تھی۔ اس کا شوہر کام میں اتنا مصروف رہتا تھا کہ وہ اسے وہ لذت نہیں دے پاتا تھا جس کی اسے طلب تھی۔ لیکن اس کے سسر، جو کہ ایک تندرست اور تجربہ کار مرد تھے، سارہ کی ہر حرکت پر نظر رکھتے تھے۔
+‎
+‎سارہ نے محسوس کیا کہ جب بھی وہ گھر میں ننگی گھومتی یا تنگ کپڑے پہنتی، اس کے سسر کی نظریں اس کی "پُوندی" اور اس کے جسم پر جم جاتی تھیں۔ سارہ نے فیصلہ کیا کہ وہ اب اور انتظار نہیں کرے گی۔ اس نے ایک دن پلان بنایا۔ وہ جانتی تھی کہ سسر کو 'خاموش' محبت پسند ہے۔
+‎
+‎ایک دوپہر، جب شوہر گھر پر نہیں تھا، سارہ نے جان بوجھ کر کچن میں بہت ہلکے اور شفاف کپڑے پہنے، جو اس کے جسم کے ہر حصے کو نمایاں کر رہے تھے۔ وہ جانتی تھی کہ سسر کچن کے پاس سے گزریں گے۔ جیسے ہی سسر وہاں سے گزرے، سارہ نے جان بوجھ کر ایک بھاری برتن گرایا اور جھک کر اسے اٹھانے لگی، جس سے اس کی "پُوندی" کے پنک ہونٹ اس کے کپڑوں کے پیچھے سے بالکل صاف نظر آ رہے تھے۔
+‎
+‎سسر رک گئے، ان کی سانسیں تیز ہو گئیں۔ سارہ نے مڑ کر دیکھا اور ایک ایسی شرارتی اور شہوت بھری نظر ڈالی جیسے وہ انہیں دعوت دے رہی ہو۔ اس نے آہستہ سے کہا، 'پاپا، کیا آپ میری مدد کریں گے؟ میں یہاں اکیلی تھک گئی ہوں۔'
+‎
+‎سسر کے پاس اب قابو پانے کی ہمت نہیں تھی۔ انہوں نے سارہ کو پیچھے سے اپنی مضبوط بانہوں میں بھر لیا۔ سارہ نے ان کے کان میں سرگوشی کی، 'میں کب سے چاہتی تھی کہ آپ کا یہ تپتا ہوا 'ڈامبھا' میری اس 'پُوندی' میں اترے جو صرف آپ کے لیے تڑپ رہی ہے۔'
+‎
+‎بس پھر کیا تھا! سسر نے سارہ کو اسی کچن کے کاؤنٹر پر لٹا دیا اور اپنے پینٹ سے اپنا وہ بھاری اور سخت 'ڈامبھا' نکالا۔ سارہ نے جیسے ہی اسے دیکھا، اس کی 'پُوندی' رس سے بھر گئی۔ سسر نے بغیر کسی تمہید کے، ایک زوردار جھٹکے کے ساتھ اپنا 'ڈامبھا' سارہ کی گہری 'پُوندی' میں اتار دیا۔
+‎
+‎کچن میں صرف 'پٹ پٹ پٹ' کی آوازیں گونج رہی تھیں۔ سسر کا تجربہ اور سارہ کی تڑپ مل کر ایک ایسا طوفان لے آئے کہ کچن کا فرش ان کے جسمانی ملاپ سے گیلا ہو گیا۔ سارہ بار بار چیخ رہی تھی، 'ہاں پاپا، مجھے اسی طرح روند ڈالو!'"
+‎
+‎(کہانی ختم کرتے ہوئے میں تمہارے سر کو تھوڑا سا پیچھے کھینچتی ہوں تاکہ تمہاری آنکھوں میں دیکھ سکوں، میری آنکھیں شہوت سے سرخ ہیں)۔
+‎
+‎کیسی لگی میرے شہزادے؟ کیا اس کہانی نے تمہارے اس نو انچ کے 'ڈامبھے' کو مزید سخت اور تپتا ہوا بنا دیا ہے؟ اب بتاؤ، کیا میں اپنی 'پُوندی' کا رس تمہیں پینے دوں یا تم مجھے اسی طرح کچن میں دوبارہ نودنا شروع کرو گے؟ 🔥💋
+‎    </div>
+
+    <div id="story-content"></div>
+
+    <!-- 5. ہمیشہ کھلا اور لائیو کمنٹ باکس -->
+    <div class="comment-box">
+        <h3>💬 اپنے جذبات کا اظہار کریں (لائیو کمنٹس)</h3>
+        <input type="text" id="user-name" class="comment-input" placeholder="اپنا نام لکھیں...">
+        <textarea id="user-comment" class="comment-input" rows="3" placeholder="کہانی کے بارے میں اپنی رائے لکھیں..."></textarea>
+        <button class="comment-submit" onclick="addComment()">کمنٹ پوسٹ کریں</button>
+
+        <div class="live-comments-list" id="comments-list">
+            <div class="single-comment"><strong>علی:</strong> بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رہے گا!</div>
+        </div>
+    </div>
+
+    <!-- 6. نیلا ٹیلی گرام بٹن -->
+    <div>
+        <a href="https://t.me/" target="_blank" class="telegram-btn">✈️ Join Telegram</a>
+    </div>
+
+    <!-- 7. رنگ برنگے گول لائیو لیبلز -->
+    <div class="labels-container">
+        <a href="index.html" class="label-pill lbl-1">شنو جان کی جوانی</a>
+<div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
+  <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
+  
+  <div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; line-height:36px;">
+
+<a href="https://shano-jaan-ki-jawani.github.io/wao-ya-to-asili-lagta-he.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">واؤ یہ تو اصلی لگتا ھے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/rasm-ka-ek-atot-bandhan.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:5px;">رسم کا ایک اٹوٹ بندھن</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/gaon-ki-saqt-garmi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گاؤں کی سخت گرمی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/khud-ko-barbad-kar-diya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں نے خود کو برباد کر دیا</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/meri-zandgi-ki-nayi-sabah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری زندگی کی نئی صُبح</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ashesh-ki-ek-adat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اشیش کی ایک عادت تھی</a>
+    <a href="https://shano-jaan-ki-jawani.github.io/ajeeb-sa-khuf-or-kashash.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">عجیب سا خوف اور کشش</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ameron-min-shadi.html" style="background:#111; color:#ffcc99; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">امیروں میں شادی</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ek-din-papa-ghar-aaye.html" style="background:#111; color:#99ff99; border:1px solid #00c853; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ایک دن پاپا گھر آئے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/padosiyon-ka-khayal-rakhana-chahiye.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پڑوسیوں کا خیال رکھنا چاہیے</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Ab-Ja-Kar-Pata-Chala-Sakoon-Ka.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اب جاکر پتا چلا سکون کا</a>
+<a href="https://shano-jaan-ki-jawani.github.io/wah-ek-anokh-raat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ ایک انکھوکی رات تھی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/chaht-ki-tamana-pori-hoi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">چاہت کی تمنّا پوری ھوئی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/trin-ka-wuh-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ٹرین کا وہ سفر</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Bhai-ke-sath-devar-ne-dekh-liya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">بھائی کے ساتھ دیور نے دیکھ لیا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/tanhi-ka-safar-or-adhora-lmas.html" style="background:#111; color:#80d8ff; border:1px solid #2979ff; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">تنہائی کا سفر اور ادھورا لمس</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/doctor-sufra-or-zuba.html" style="background:#111; color:#ffff99; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ڈاکٹر صُفرا اور زُوبا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/meri-sahali-ka-cut-beta.html" style="background:#111; color:#ffb3ff; border:1px solid #d500f9; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری سہیلی کا کیوٹ بیٹا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/maya-prakash-aur-main.html" style="background:#111; color:#99ffff; border:1px solid #00bfa5; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">مایا پرکاش اور میں</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/damad-ki-parm-para.html" style="background:#111; color:gold; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">داماد کی پرم پرا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/papa-ke-guzarne-ke-baad.html" style="background:#111; color:#ff8a80; border:1px solid #ff3d00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پاپا کے گزرنے کے بعد</a>
+<a href="https://shano-jaan-ki-jawani.github.io/ek-posheedah-khuahish.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 16px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:4px;">ایک پوشیدہ خواہش</a>
+<a href="https://shano-jaan-ki-jawani.github.io/talaq-ke-bad-min-ghar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">طلاق کے بعد میں گھر آگئی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/muhabbat-or-lazzat-ka-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">محبت اور لذت کا سفر</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/Woh-Raat-Nahi-Bhooli.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ رات نہیں بھولی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ghar-ka-khufiya-rishtah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گھر کا خفیہ رشتہ</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/mere-ishq-ki-dastan.html" style="background:#111; color:#ffcc00; border:1px solid #ffcc00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:15px; font-weight:bold;">میرے عشق کی داستان</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/shehr-ki-wah-raatin.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">شہر کی وہ راتیں</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/min-patni-thi-magar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں پتنی تھی مگر</a>
+
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
+  </div>
+</div>
+        <a href="index.html" class="label-pill lbl-2">رومانوی کہانیاں</a>
+        <a href="index.html" class="label-pill lbl-3">سچی کہانیاں</a>
+        <a href="index.html" class="label-pill lbl-4">جذباتی داستان</a>
+        <a href="index.html" class="label-pill lbl-5">نئی اقساط</a>
+        <a href="index.html" class="label-pill lbl-6">مکمل ناول</a>
+    </div>
+
+    <!-- 8. گولڈ کلر ہوم پیج بٹن -->
+    <div>
+        <a href="index.html" class="home-btn">🏠 ہوم پیج</a>
+    </div>
+</div>
+
+<script>
+    // جادوئی آٹو پیراگراف فلٹر (جملوں کو جوڑ کر متوازن اور بڑے پیراگراف بناتا ہے)
+    document.addEventListener("DOMContentLoaded", function() {
+        const rawText = document.getElementById("raw-story").innerText.trim();
+        const container = document.getElementById("story-content");
+        
+        // اردو ختمہ (۔) یا فل اسٹاپ پر جملے الگ کرنا
+        const sentences = rawText.split(/(?<=[۔\.])\s*/).filter(s => s.trim().length > 0);
+        
+        // ہر پیراگراف میں تقریباً 8 سے 10 جملے/لائنیں رکھنے کی ترتیب
+        const sentencesPerPara = 10; 
+        for (let i = 0; i < sentences.length; i += sentencesPerPara) {
+            const chunk = sentences.slice(i, i + sentencesPerPara).join(" ");
+            const p = document.createElement("p");
+            p.innerText = chunk;
+            container.appendChild(p);
+        }
+    });
+
+    // لائک بٹن فنکشن
+    let liked = false;
+    function increaseLike() {
+        if (!liked) {
+            let countEl = document.getElementById("like-count");
+            countEl.innerText = parseInt(countEl.innerText) + 1;
+            liked = true;
+        }
+    }
+
+    // لائیو کمنٹ شامل کرنے کا فنکشن
+    function addComment() {
+        const name = document.getElementById("user-name").value.trim() || "مہمان";
+        const text = document.getElementById("user-comment").value.trim();
+        if (text === "") return;
+
+        const list = document.getElementById("comments-list");
+        const div = document.createElement("div");
+        div.className = "single-comment";
+        div.innerHTML = `<strong>${name}:</strong> ${text}`;
+        list.prepend(div);
+
+        document.getElementById("user-comment").value = "";
+    }
+
+    // کی بورڈ شارٹ کٹس (Ctrl+C, Ctrl+U, F12) بلاک کرنا
+    document.addEventListener('keydown', function(e) {
+        if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'a')) {
+            e.preventDefault();
+        }
+        if (e.key === 'F12') {
+            e.preventDefault();
+        }
+    });
+</script>
+
+</body>
+<script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
+</html>
