@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رینے کیلئے ایک ھی کمرہ تھا - شنو جان کی جوانی</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+            margin: 0;
+            padding: 15px;
+            text-align: center;
+        }
+        .story-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #050505;
+            border: 2px solid #ff007f;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.4);
+            text-align: center;
+        }
+        .thumb-wrapper {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid #ff007f;
+            margin-bottom: 15px;
+        }
+        .thumb-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none;
+        }
+        .story-title {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 15px 0;
+            text-shadow: 0 0 10px #ff007f;
+            line-height: 1.8;
+        }
+        .like-btn {
+            background: linear-gradient(45deg, #ff007f, #ff0066);
+            color: #ffffff;
+            border: none;
+            padding: 10px 28px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 12px rgba(255, 0, 127, 0.7);
+            margin: 10px 0 25px 0;
+            font-family: inherit;
+            transition: transform 0.2s;
+        }
+        .like-btn:active {
+            transform: scale(0.95);
+        }
+        #story-content p {
+            color: #ffffff;
+            font-size: 23px;
+            font-weight: 700;
+            line-height: 2.3;
+            margin-bottom: 30px;
+            text-align: center;
+            padding: 10px;
+            border-bottom: 1px dashed rgba(255, 0, 127, 0.3);
+        }
+        .comment-section {
+            margin-top: 35px;
+            border: 2px solid #ff007f;
+            border-radius: 12px;
+            padding: 20px;
+            background-color: #0a0a0a;
+            text-align: center;
+        }
+        .comment-heading {
+            color: #ff007f;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .live-comment-box {
+            border: 1.5px solid #ff0066;
+            background-color: #121212;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            line-height: 1.9;
+        }
+        .comment-input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1.5px solid #ff007f;
+            background-color: #000000;
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 16px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .comment-submit {
+            background-color: #ff007f;
+            color: #ffffff;
+            border: none;
+            padding: 8px 25px;
+            border-radius: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        .telegram-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #0088cc, #00aaff);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 25px 0;
+            box-shadow: 0 0 15px rgba(0, 136, 204, 0.6);
+        }
+        .labels-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .label-pill {
+            padding: 6px 16px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+        }
+        .l1 { background-color: #e91e63; }
+        .l2 { background-color: #9c27b0; }
+        .l3 { background-color: #3f51b5; }
+        .l4 { background-color: #009688; }
+        .l5 { background-color: #ff5722; }
+        .l6 { background-color: #f44336; }
+        .l7 { background-color: #673ab7; }
+        .home-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ffd700, #ffb300);
+            color: #000000;
+            text-decoration: none;
+            padding: 12px 35px;
+            border-radius: 30px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+        }
+    </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onpaste="return false;">
+
+    <div class="story-container">
+        <!-- تھمب نیل تصویر (4:3) -->
+        <div class="thumb-wrapper">
+            <img src="file_00000000cc38820e8458ae2cc698f568.png" alt="رینے کیلئے ایک ھی کمرہ تھا" draggable="false">
+        </div>
+
+        <!-- کہانی کا ٹائٹل -->
+        <h1 class="story-title">رینے کیلئے ایک ھی کمرہ تھا</h1>
+
+        <!-- گلابی لائک بٹن -->
+        <button class="like-btn" onclick="addLike()">❤️ پسند کریں (<span id="like-count">148</span>)</button>
+
+        <!-- مکمل کہانی کا متن (یہاں پوری کہانی پیسٹ کریں، خودکار فلٹر اسے دس دس لائنوں کے پیراگراف بنا دے گا) -->
+        <div id="raw-story" style="display:none;">
+‎Rehne ke liye ek hi kamra tha
+‎
+‎ھیلو دوستو میرا نام سونیا ھے میں ایک غریب گھرانے سے ھوں اور جب میری عمر پچیس سال ھوئی تو تب میری شادی وقاص سے ھوئی میں جہاں جاب کرتی تھی وقاص بھی وہیں جاب کرتا تھا
+‎ پہلے ہماری دوستی ھوئی پھر پیار ھو گیا وقاص نے مجھ سے شادی کا کہا میں بھی مان گئی اور پھر وقاص ہمارے گھر اپنے بھائی اشفاق کے ساتھ میرا رشتہ مانگنے آیا اور میرا رشتہ ھو گیا 
+‎
+‎شادی کی تیاریاں ھونے لگی اور دھوم دھام سے ہماری شادی ھو گئی وقاص مجھے دلہن بنا کر اپنے گھر میں لایا سوہاگ رات کو اشفاق اپنے کسی دوست کے گھر سویا تھا ھم سوہاگ رات جوش و خروش کی اور وقت کا پتا ھی نہیں چلا کے صبح ھو گئی اور ھم دونوں سو گئے
+‎ دس بجے کے قریب گیٹ بیل بار بار بجنے لگی اور میری آنکھ کھل گئی لیکن وقاص گہری نیند میں تھا میں کپڑے پہن کر گیٹ کھولی تو
+‎سامنے اشفاق تھا اندر آیا کہا بھابھی مجھے بھوک لگی ھے میں باہر سے سب کیلئے ناشتہ لاتا ھوں میں نے کہا باہر سے لانے کی ضرورت نہیں ھے میں بنا دیتی ھوں اشفاق نے کہا بھابھی آج پہلا دن ھے میں باہر سے لاتا ھوں لیکن میں نے منع کیا پھر میں ناشتہ بنانے لگی اور وقاص بھی آگیا اور اشفاق کو ڈانٹنے لگا کے تم باہر سے لاتے میں نے وقاص سے کہا وہ تو باہر لانے کی ضد کر رہا تھا میں نے منع کیا پھر ھم نے ناشتہ کیا 
+‎اب ایک ھی روم تھا تو ھم اشفاق کو بار بار دوست کے گھر سونے کا نہیں بول سکتے تھے
+‎ تو لحاظہ میں اور وقاص بیڈ پر سونے لگے اور اشفاق نیچے سونے لگا
+‎لیکن میری یہ عادت تھی میں اپنی لذت بھری آہوں اور سانسوں کو روک نہیں پاتی تھی ایک کمرہ اور ہماری لذت بھری آہیں سانسیں اور جسموں کے ٹکرانے کی آوازیں سارے کمرے میں گونج رھی ھوتی لیکن
+‎اشفاق کا بُرا حال ھو جاتا اشفاق پر وقاص تو دھیان نہیں دیتا تھا
+‎لیکن میں دیکھتی رہتی تھی کبھی اپنے کانوں پر تکیہ رکھ لیتا کبھی کانوں میں ہینڈ فری لگا لیتا کبھی میں اور وقاص دونوں بنا کپڑوں کے ھوتے
+‎ اور 
+‎ایک دوسرے میں گم ھو جاتے کبھی اشفاق خود کو چادر میں لپیٹ لیتا کبھی چادر سے دیکھ رہا ھوتا اشفاق کا ڈامبھا فل ٹائٹ ھوتا
+‎یہ سب باتیں میں نے وقاص کو کبھی نہیں بتائی ورنہ اشفاق کو وقاص کہیں اور بھیجتا یا دونوں میں تکرار ھوتی اور میں نہیں چاہتی تھی کے دونوں بھائیوں میں لڑائی ھوں اور اشفاق پر میری وجہ سے کوئی مصیبت آئے ویسے اشفاق بہت اچھا انسان ھے
+‎
+‎ایک رات ایسا ھوا کے میں وقاص کے اوپر تھی اشفاق پر میری نظر پڑی
+‎اشفاق چادر اوڑھے ھوا تھا لیکن
+‎ اشفاق اپنے ڈامبھے کو سہلاتا ہمیں دیکھ رہا تھا چادر کے اندر سے میں سمجھ گئی کے اشفاق بہت تپش میں ھے
+‎اسی طرح ایک رات اشفاق بہت تپش میں تھا اتنی تیزی سے اپنے ڈامبھے کو سہلا رہا تھا کے میں دیکھتی رھی مگر وقاص کو پتا ھی نہیں تھا کے اشفاق پر کیا بیت رھی ھے
+‎ وقاص تو بس اپنی پیاس بجھانے میں ھوتا تھا وہ اشفاق پر دھیان نہیں دیتا تھا میں دیکھتی تھی 
+‎
+‎ایک دن میں نے اشفاق سے پوچھ لیا کے اشفاق میں خوبصورت ھوں کے نہیں اشفاق نے تو میری تعریف کے پُل باندھ دیئے
+‎ اب میرا دل کرتا کے اشفاق سے پوچھوں کے تم رات کو کیا کر رھے ھوتے ھو اور میں نے پوچھ ھی لیا
+‎اشفاق پہلے شرما کر مسکرانے لگا میں بولی مجھے تم اپنی دوست سمجھوں میں کسی کو نہیں بتاؤں گی
+‎ تم مجھ سے وہ شیئر کر سکتے ھو جو تم کسی سے نہیں کرتے اور اس طرح اشفاق کو مجھ پر بھروسہ ھو گیا میں بولی اب بتاؤ رات کو تم کیا کرتے ھوں 
+‎اشفاق نے کہا بھابھی رات کو جب تم اور بھائیاں لذت میں مصروف ھوتے ھو تو تمہاری سانسوں کی آوزیں اور تمہاری جسموں کے ٹکرانے کی آوازیں اور تم دونوں کو کرتے دیکھ کر میرے جسم میں آگ لگ۔جاتی ھے
+‎بھابھی بس ایک رات میں نے تمہارا جسم دیکھا تھا، 
+‎میں اشفاق کے قریب ھو کر بولی اچھا تو پھر میرا جسم کیسا لگا
+‎ اشفاق نے کہا بھابھی تمہارا جسم بہت پیارا ھے اور جب تم دونوں مصروف ھوتے ھو تو میرا کھڑا ھو جاتا ھے
+‎میں
+‎ اشفاق کا ہاتھ اپنے ہاتھ میں لے کر بولی کیا کھڑا ھو جاتا ھے اشفاق نے کہا ڈامبھا بھابی میں نے کہا پھر تم کیا کرتے ھو اشفاق نے کہا پھر میں ڈامبھے کو سہلاتا ھوا آپ کو دیکھتا ھوں اور تم دونوں تو فارغ ھو جاتے ھو پھر میں تھوک لگا کر خود کو فارغ کرتا ھوں میں نے
+‎میں ہنسنے لگی
+‎میں نے کہا اگر تم بھائی کو نہ بتاؤ تو میرے ساتھ وہ کر سکتے ھو جو سوچتے ھو
+‎اشفاق نے کہا 
+‎ہاں بھابھی آپ کی قسم یہ راز صرف ھم دونوں میں رھے گا اشفاق تو مجھے پیار کرنے میں پاگل سا ھو گیا 
+‎لیکن
+‎مجھے بہت مزہ آرہا تھا اشفاق کا ڈامبھا تو پہلوان جیسا تگڑا تھا بہت مزہ آیا اشفاق کو پوندی ڈھام منہ کے ایسے مزے دیئے کے 
+‎اشفاق کہتا بس
+‎سونیا بھابھی ھو اتنا پاگل ھو گیا جب وقاص اپنی لذت پوری کرکے سوتا تو اشفاق آجاتا سلوسلو کرتے رہتے جب برداش نہ ھوتا تو ھم کچن یا باتھروم چلے جاتے 
+‎وقاص کام پر ھوتا گھر کا کام ختم کر کے
+‎میں اور اشفاق مست ھو جاتے کچھ مہنوں میں پریگننٹ ھو گئی بیٹی ھوئی
+‎
+‎
+‎اگلے حصہ کیلئے کمنٹ کریں
+        </div>
+
+        <!-- خودکار پیراگراف کنٹینر -->
+        <div id="story-content"></div>
+
+        <!-- ہمیشہ کھلا اور لائیو گلابی کمنٹ باکس -->
+        <div class="comment-section">
+            <div class="comment-heading">💬 قارئین کے لائیو تبصرے</div>
+            <div id="comments-list">
+                <div class="live-comment-box">دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</div>
+            </div>
+            <input type="text" id="new-comment" class="comment-input" placeholder="اپنا پیارا سا کمنٹ یہاں لکھیں...">
+            <button class="comment-submit" onclick="postComment()">کمنٹ پوسٹ کریں</button>
+        </div>
+
+        <!-- نیلا ٹیلی گرام بٹن -->
+        <div>
+            <a href="https://t.me/" target="_blank" class="telegram-btn">✈️ Join Telegram</a>
+        </div>
+<div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
+  <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
+  
+  <div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; line-height:36px;">
+
+<a href="https://shano-jaan-ki-jawani.github.io/wao-ya-to-asili-lagta-he.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">واؤ یہ تو اصلی لگتا ھے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/rasm-ka-ek-atot-bandhan.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:5px;">رسم کا ایک اٹوٹ بندھن</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/gaon-ki-saqt-garmi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گاؤں کی سخت گرمی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/khud-ko-barbad-kar-diya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں نے خود کو برباد کر دیا</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/meri-zandgi-ki-nayi-sabah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری زندگی کی نئی صُبح</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ashesh-ki-ek-adat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اشیش کی ایک عادت تھی</a>
+    <a href="https://shano-jaan-ki-jawani.github.io/ajeeb-sa-khuf-or-kashash.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">عجیب سا خوف اور کشش</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ameron-min-shadi.html" style="background:#111; color:#ffcc99; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">امیروں میں شادی</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ek-din-papa-ghar-aaye.html" style="background:#111; color:#99ff99; border:1px solid #00c853; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ایک دن پاپا گھر آئے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/padosiyon-ka-khayal-rakhana-chahiye.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پڑوسیوں کا خیال رکھنا چاہیے</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Ab-Ja-Kar-Pata-Chala-Sakoon-Ka.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اب جاکر پتا چلا سکون کا</a>
+<a href="https://shano-jaan-ki-jawani.github.io/wah-ek-anokh-raat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ ایک انکھوکی رات تھی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/chaht-ki-tamana-pori-hoi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">چاہت کی تمنّا پوری ھوئی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/trin-ka-wuh-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ٹرین کا وہ سفر</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Bhai-ke-sath-devar-ne-dekh-liya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">بھائی کے ساتھ دیور نے دیکھ لیا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/tanhi-ka-safar-or-adhora-lmas.html" style="background:#111; color:#80d8ff; border:1px solid #2979ff; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">تنہائی کا سفر اور ادھورا لمس</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/doctor-sufra-or-zuba.html" style="background:#111; color:#ffff99; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ڈاکٹر صُفرا اور زُوبا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/meri-sahali-ka-cut-beta.html" style="background:#111; color:#ffb3ff; border:1px solid #d500f9; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری سہیلی کا کیوٹ بیٹا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/maya-prakash-aur-main.html" style="background:#111; color:#99ffff; border:1px solid #00bfa5; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">مایا پرکاش اور میں</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/damad-ki-parm-para.html" style="background:#111; color:gold; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">داماد کی پرم پرا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/papa-ke-guzarne-ke-baad.html" style="background:#111; color:#ff8a80; border:1px solid #ff3d00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پاپا کے گزرنے کے بعد</a>
+<a href="https://shano-jaan-ki-jawani.github.io/ek-posheedah-khuahish.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 16px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:4px;">ایک پوشیدہ خواہش</a>
+<a href="https://shano-jaan-ki-jawani.github.io/talaq-ke-bad-min-ghar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">طلاق کے بعد میں گھر آگئی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/muhabbat-or-lazzat-ka-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">محبت اور لذت کا سفر</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/Woh-Raat-Nahi-Bhooli.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ رات نہیں بھولی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ghar-ka-khufiya-rishtah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گھر کا خفیہ رشتہ</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/mere-ishq-ki-dastan.html" style="background:#111; color:#ffcc00; border:1px solid #ffcc00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:15px; font-weight:bold;">میرے عشق کی داستان</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/shehr-ki-wah-raatin.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">شہر کی وہ راتیں</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/min-patni-thi-magar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں پتنی تھی مگر</a>
+
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
+  </div>
+</div>
+
+        <!-- رنگ برنگے لائیو لیبلز -->
+        <div class="labels-container">
+            <a href="#" class="label-pill l1">شنو جان کی جوانی</a>
+            <a href="#" class="label-pill l2">رومانوی کہانیاں</a>
+            <a href="#" class="label-pill l3">مکمل ناول</a>
+            <a href="#" class="label-pill l4">سچی آپ بیتی</a>
+            <a href="#" class="label-pill l5">نئی قسط</a>
+            <a href="#" class="label-pill l6">جوانی کی داستان</a>
+            <a href="#" class="label-pill l7">خصوصی کہانیاں</a>
+        </div>
+
+        <!-- گولڈ ہوم پیج بٹن -->
+        <div>
+            <a href="index.html" class="home-btn">🏠 ہوم پیج</a>
+        </div>
+    </div>
+
+    <script>
+        // خودکار پیراگراف جنریٹر (ہر پیراگراف تقریباً 10 لائنوں کے برابر الفاظ پر مشتمل ہوگا)
+        document.addEventListener("DOMContentLoaded", function() {
+            const rawText = document.getElementById("raw-story").innerText.trim();
+            const container = document.getElementById("story-content");
+            const words = rawText.split(/\s+/);
+            const wordsPerParagraph = 110; // موبائل اسکرین پر 10 لائنوں کے برابر الفاظ
+
+            for (let i = 0; i < words.length; i += wordsPerParagraph) {
+                const chunk = words.slice(i, i + wordsPerParagraph).join(" ");
+                const p = document.createElement("p");
+                p.textContent = chunk;
+                container.appendChild(p);
+            }
+        });
+
+        // لائک کاؤنٹر فنکشن
+        let liked = false;
+        function addLike() {
+            const countSpan = document.getElementById("like-count");
+            let count = parseInt(countSpan.innerText);
+            if (!liked) {
+                countSpan.innerText = count + 1;
+                liked = true;
+            }
+        }
+
+        // لائیو کمنٹ شامل کرنے کا فنکشن
+        function postComment() {
+            const input = document.getElementById("new-comment");
+            const text = input.value.trim();
+            if (text !== "") {
+                const list = document.getElementById("comments-list");
+                const div = document.createElement("div");
+                div.className = "live-comment-box";
+                div.textContent = text;
+                list.appendChild(div);
+                input.value = "";
+            }
+        }
+
+        // کی بورڈ شارٹ کٹ لاک (Ctrl+C, Ctrl+U, Ctrl+S)
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'a')) {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+<script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
+</html>
