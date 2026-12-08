@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خاموش رات کا شور - شنو جان کی جوانی</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 12px;
+      background-color: #000000;
+      color: #ffffff;
+      font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Tahoma, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .story-card {
+      width: 100%;
+      max-width: 720px;
+      background-color: #000000;
+      border: 2px solid #ff007f;
+      border-radius: 18px;
+      padding: 20px 18px 28px;
+      text-align: center;
+      box-shadow: 0 0 22px rgba(255, 0, 127, 0.25);
+    }
+
+    .thumb-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 2px solid #ff007f;
+      background-color: #050505;
+      margin: 0 auto 14px;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+      -webkit-user-drag: none;
+    }
+
+    .story-title {
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: 800;
+      margin: 8px 0 12px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .like-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 10px 0 22px;
+    }
+
+    .like-btn {
+      background-color: #ff007f;
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 24px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 0 14px rgba(255, 0, 127, 0.45);
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .like-btn:hover {
+      background-color: #ff2a94;
+      transform: scale(1.03);
+    }
+
+    .like-btn.liked {
+      background-color: #ff0066;
+    }
+
+    .story-content {
+      margin: 18px auto 28px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+
+    .story-para {
+      color: #ffffff;
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 2.15;
+      margin: 0 0 24px;
+      text-align: center;
+      word-break: break-word;
+    }
+
+    .comments-section {
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .comments-heading {
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .comment-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .comment-input,
+    .comment-textarea {
+      width: 100%;
+      max-width: 560px;
+      background-color: #050505;
+      color: #ffffff;
+      border: 2px solid #ff007f;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 17px;
+      font-weight: 600;
+      text-align: center;
+      outline: none;
+      -webkit-user-select: text;
+      user-select: text;
+    }
+
+    .comment-textarea {
+      min-height: 92px;
+      resize: vertical;
+      line-height: 1.7;
+    }
+
+    .comment-submit {
+      background-color: #ff007f;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 26px;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .comment-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .comment-item {
+      width: 100%;
+      max-width: 560px;
+      background-color: #050505;
+      border: 2px solid #ff007f;
+      border-radius: 12px;
+      padding: 14px;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .comment-author {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ff80bf;
+      margin-bottom: 6px;
+    }
+
+    .comment-text {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.8;
+      color: #ffffff;
+    }
+
+    .telegram-wrap {
+      margin: 24px 0 18px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .telegram-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: #0088cc;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: 800;
+      padding: 12px 28px;
+      border-radius: 999px;
+      box-shadow: 0 0 14px rgba(0, 136, 204, 0.45);
+    }
+
+    .labels-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 18px 0 22px;
+    }
+
+    .label-pill {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      line-height: 1.4;
+    }
+
+    .lbl-1 { background-color: #e91e63; }
+    .lbl-2 { background-color: #9c27b0; }
+    .lbl-3 { background-color: #3f51b5; }
+    .lbl-4 { background-color: #009688; }
+    .lbl-5 { background-color: #ff5722; }
+    .lbl-6 { background-color: #795548; }
+
+    .home-wrap {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .home-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #ffd700, #d4af37);
+      color: #000000;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: 800;
+      padding: 12px 30px;
+      border-radius: 999px;
+      box-shadow: 0 0 14px rgba(255, 215, 0, 0.35);
+    }
+
+    @media (max-width: 600px) {
+      .story-title {
+        font-size: 25px;
+      }
+      .story-para {
+        font-size: 21px;
+        line-height: 2.1;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+
+  <article class="story-card" id="storyCard">
+    <div class="thumb-wrap">
+      <img src="file_0000000074b882118f21d725f96571a8.png" alt="خاموش رات کا شور" />
+    </div>
+
+    <h1 class="story-title">خاموش رات کا شور</h1>
+
+    <div class="like-box">
+      <button type="button" class="like-btn" id="likeBtn" onclick="toggleLike()">
+        <span>❤️ لائک</span>
+        <span id="likeCount">0</span>
+      </button>
+    </div>
+
+    <div class="story-content" id="autoStoryContainer"></div>
+
+    <!-- ہمیشہ کھلا اور لائیو کمنٹ باکس -->
+    <section class="comments-section" id="commentsSection">
+      <h2 class="comments-heading">تبصرے (لائیو)</h2>
+
+      <form class="comment-form" onsubmit="addComment(event)">
+        <input
+          type="text"
+          id="commenterName"
+          class="comment-input"
+          placeholder="آپ کا نام (اختیاری)"
+        />
+        <textarea
+          id="commentInput"
+          class="comment-textarea"
+          placeholder="اپنا کمنٹ لکھیں..."
+          required
+        ></textarea>
+        <button type="submit" class="comment-submit">کمنٹ پوسٹ کریں</button>
+      </form>
+
+      <div class="comment-list" id="commentList"></div>
+    </section>
+
+    <!-- ٹیلی گرام بٹن -->
+    <div class="telegram-wrap">
+      <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="telegram-btn">
+        <span>✈️ Join Telegram</span>
+      </a>
+    </div>
+<div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
+  <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
+  
+  <div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; line-height:36px;">
+
+<a href="https://shano-jaan-ki-jawani.github.io/wao-ya-to-asili-lagta-he.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">واؤ یہ تو اصلی لگتا ھے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/rasm-ka-ek-atot-bandhan.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:5px;">رسم کا ایک اٹوٹ بندھن</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/gaon-ki-saqt-garmi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گاؤں کی سخت گرمی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/khud-ko-barbad-kar-diya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں نے خود کو برباد کر دیا</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/meri-zandgi-ki-nayi-sabah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری زندگی کی نئی صُبح</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ashesh-ki-ek-adat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اشیش کی ایک عادت تھی</a>
+    <a href="https://shano-jaan-ki-jawani.github.io/ajeeb-sa-khuf-or-kashash.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">عجیب سا خوف اور کشش</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ameron-min-shadi.html" style="background:#111; color:#ffcc99; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">امیروں میں شادی</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ek-din-papa-ghar-aaye.html" style="background:#111; color:#99ff99; border:1px solid #00c853; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ایک دن پاپا گھر آئے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/padosiyon-ka-khayal-rakhana-chahiye.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پڑوسیوں کا خیال رکھنا چاہیے</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Ab-Ja-Kar-Pata-Chala-Sakoon-Ka.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اب جاکر پتا چلا سکون کا</a>
+<a href="https://shano-jaan-ki-jawani.github.io/wah-ek-anokh-raat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ ایک انکھوکی رات تھی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/chaht-ki-tamana-pori-hoi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">چاہت کی تمنّا پوری ھوئی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/trin-ka-wuh-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ٹرین کا وہ سفر</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Bhai-ke-sath-devar-ne-dekh-liya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">بھائی کے ساتھ دیور نے دیکھ لیا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/tanhi-ka-safar-or-adhora-lmas.html" style="background:#111; color:#80d8ff; border:1px solid #2979ff; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">تنہائی کا سفر اور ادھورا لمس</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/doctor-sufra-or-zuba.html" style="background:#111; color:#ffff99; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ڈاکٹر صُفرا اور زُوبا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/meri-sahali-ka-cut-beta.html" style="background:#111; color:#ffb3ff; border:1px solid #d500f9; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری سہیلی کا کیوٹ بیٹا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/maya-prakash-aur-main.html" style="background:#111; color:#99ffff; border:1px solid #00bfa5; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">مایا پرکاش اور میں</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/damad-ki-parm-para.html" style="background:#111; color:gold; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">داماد کی پرم پرا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/papa-ke-guzarne-ke-baad.html" style="background:#111; color:#ff8a80; border:1px solid #ff3d00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پاپا کے گزرنے کے بعد</a>
+<a href="https://shano-jaan-ki-jawani.github.io/ek-posheedah-khuahish.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 16px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:4px;">ایک پوشیدہ خواہش</a>
+<a href="https://shano-jaan-ki-jawani.github.io/talaq-ke-bad-min-ghar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">طلاق کے بعد میں گھر آگئی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/muhabbat-or-lazzat-ka-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">محبت اور لذت کا سفر</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/Woh-Raat-Nahi-Bhooli.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ رات نہیں بھولی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ghar-ka-khufiya-rishtah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گھر کا خفیہ رشتہ</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/mere-ishq-ki-dastan.html" style="background:#111; color:#ffcc00; border:1px solid #ffcc00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:15px; font-weight:bold;">میرے عشق کی داستان</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/shehr-ki-wah-raatin.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">شہر کی وہ راتیں</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/min-patni-thi-magar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں پتنی تھی مگر</a>
+
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
+  </div>
+</div>
+
+    <!-- رنگ برنگے لائیو لیبلز -->
+    <div class="labels-wrap" id="liveLabels">
+      <a href="index.html#label-kahani" class="label-pill lbl-1">دلچسپ کہانی</a>
+      <a href="index.html#label-jazbat" class="label-pill lbl-2">جذباتی سفر</a>
+      <a href="index.html#label-raat" class="label-pill lbl-3">رات کی باتیں</a>
+      <a href="index.html#label-qist" class="label-pill lbl-4">نئی قسط</a>
+      <a href="index.html#label-zindagi" class="label-pill lbl-5">بدلتی زندگی</a>
+      <a href="index.html#label-special" class="label-pill lbl-6">شنو جان کی جوانی</a>
+    </div>
+
+    <!-- ہوم پیج بٹن -->
+    <div class="home-wrap">
+      <a href="index.html" class="home-btn">🏠 ہوم پیج</a>
+    </div>
+  </article>
+
+  <script>
+    const STORY_SLUG = "Khamoush-Raat-Ka-Shor";
+
+    // پوری کہانی کا متن ایک ساتھ
+    const RAW_STORY_TEXT = `‎Khamoush Raat Ka Shor
+‎خاموش رات کا شور
+‎ھیلو دوستو میرا نام عثمان ہے میرا تعلق ایک متوسط گھرانے سے ہے، میرے گھر میں میرے والدین اور ایک چھوٹی بہن ہے میں ایک سادہ سا لڑکا تھا، لیکن میری زندگی اس دن بدل گئی جب میری ملاقات عمر سے ہوئی
+‎
+‎ہماری دوستی کالج کے دنوں میں ہوئی، آہستہ آہستہ ہماری دوستی گہری ہوتی گئی اور ہم ایک دوسرے کے بہت قریب،
+‎آگئے عمر بہت ھی کیوٹ نوجوان تھا دل کا صاف اور پیارا بھی بہت تھا جسامت کمر بھرا ھوا تھا عمر میرا بہت اچھا دوست اور شرارتی تھا 
+‎
+‎وہ رات میں کبھی نہیں بھول پایا اور وہ سردیوں کی راتیں تھیں، جب عمر اور میں نے فیصلہ کیا کہ شہر کے شور سے دور کہیں دور ھم گھومنے چلتے ہیں اور
+‎ہم ایک پہاڑی علاقے کی طرف نکل گئے، جہاں خاموشی اور سکون تھا۔ ابھی ہم راستے میں ہی تھے کہ اچانک آسمان سے بارش برستی اور سردی بڑھ گئی۔ ہمیں فوراً ایک ہوٹل میں پناہ لینی پڑی
+‎
+‎ہوٹل کا وہ کمرہ چھوٹا تھا مگر وہاں کی تپش ہمارے درمیان بڑھ رہی تھی۔ ہم دونوں بیڈ پر لیٹے ہوئے تھے، کمرے میں صرف ہماری سانسوں کی آواز تھی۔ میں نے عمر کی طرف دیکھا وہ بھی مجھے ہی دیکھ رہا تھا۔ عمر میرے بہت قریب ہوا اور عمر کی آنکھوں میں مستی کی چمک تھی عمر نے دبی ہوئی آواز میں کہا
+‎عثمان... میں تمہارا لن چوسنا چاہتا ہوں
+‎پہلے تو میں عمر کی بات سن کر چونک گیا،
+‎میں ابھی عمر کو کچھ کہنے والا تھا کے عمر نے میرے سخت اور تپتے ہوئے ڈامبھے کو میری چڈی کے اوپر سے ہی پکڑ کر سہلاتے کہاں عثمان ایسا پیار کروں گا کے تم کو مزہ آئے گا،
+‎
+‎عمر کی وہ معصومیت اور چہرے پر اس کی التجاء ایسی تھی کہ وہ تڑپ مجھے اور بھی گرم کر گئی۔ چڈی میں میرا ڈامبھا بالکل سخت ہو چکا تھا۔ عمر میرے کھڑے اور سخت ڈامبھے کو آہستہ آہستہ سہلا رہا تھا میں نے عمر کو اپنی طرف کھینچا اور عمر کے ہونٹوں کو اپنے ہونٹوں سے چھو لیا۔
+‎
+‎عمر میرے اوپر آ گیا، میرا سخت اور گرم ڈامبھا عمر کی ڈھام کے دونوں موٹے ہیپ کے بیچ میں تھا، اور میں اپنی تپش عمر کی ڈھام کے ذریعے محسوس کر رہا تھا۔ عمر نے مجھے اپنی بانہوں میں بھر لیا اور ہم ایک دوسرے کے چہرے کو پیار کرنے لگے۔ پھر عمر نے میری شرٹ اتاری اور میں نے بھی عمر کی شرٹ اتار دی۔
+‎
+‎عمر فل مستی میں مجھے چومتا ہوا نیچے کی طرف آیا اور میری چڈی کے اوپر ہی میرے ڈامبھے کو چومنے اور چوسنے لگا۔ عمر نے مجھے پاگل کر دیا پھر عمر نے میری چڈی نیچے کی اور میری آنکھوں میں آنکھیں ڈال کر میرے اس سخت ڈامبھے کو اپنے منہ میں بھر لیا اور اسے چوسنا شروع کر دیا۔ وہ رات ہماری زندگی کی سب سے الگ اور یادگار رات تھی۔
+‎
+‎پھر عمر نے میری چڈی مکمل اتار دی اور میرے ڈامبھے پر شہد لگا کر اسے چاٹنے اور چوسنے لگا۔ ایسا مزہ مجھے زندگی میں پہلے کبھی نہیں آیا تھا۔ میں اپنی گرم سانسوں سے عمر کے کان کے پاس سرگوشی کرنے لگا: آہ... عمر... تم کتنے پیارے ہو، تمہارا یہ جسم، تمہاری یہ تپش... مجھے پاگل کر رہی ہے۔
+‎
+‎میں نے عمر کی تعریف کی، میری آنکھوں میں شہوت تھی، میں نے عمر کی ڈھام کو مضبوطی سے پکڑا اور اپنی طرف کیا۔ میں نے عمر کی چڈی نیچے کی اور عمر کی ڈھام کو چاٹنا شروع کر دیا۔
+‎
+‎عمر سے میں نے کہا، عمر اب تم بتاؤ، جب میری زبان تیری گانڈ کو چھو رہی ھے، تو تمہیں کیسا محسوس ہو رہا ھے عمر نے کہا عثمان بہت مزہ آرہا ھے
+‎
+‎عمر کی ڈھام پر میری زبان کی وہ گرم اور گیلی حرکت عمر کے
+‎پورے جسم میں بجلی کی طرح دوڑ رہی تھی۔ میں نے اپنی آنکھیں بند کر لیں اور ایک گہری آہ بھری۔ عمر کی زبان کا ہر ایک وار مجھے پاگل کر رہا تھا۔ 
+‎میں عمر کی زبان کی اس گرمی اور نمی کے نیچے پگھل رہا تھا۔ میری زبان جب عمر کی گانڈ کے سوراخ کے گرد گھومتی اور پھر اسے چاٹتی، تو عمر کے منہ سے بے اختیار "آہ" نکل جاتی۔ عمر نے کندھوں کو مضبوطی سے پکڑ لیا کیونکہ لذت کی شدت بڑھتی جا رہی تھی۔ میں اپنی زبان کو مزید گہرا کیا، ایسے میں عمر کی گانڈ کے اندر اپنی زبان کی تپش محسوس کرنے لگا۔ عمر تڑپ کر اپنا کولہا تھوڑا اوپر اٹھانے لگا تاکہ تمہاری زبان کو مزید جگہ مل سکے۔ میرے منہ کی وہ گیلی اور گرم حرکت میرے پورے جسم میں ایک عجیب سی لہر دوڑا رہی تھی۔ میں نے عمر کے سر کو تھوڑا سا پیچھے کھینچا تاکہ میں عمر کا چہرہ دیکھ سکوں، اور عمر کی آنکھوں میں وہ جنون دیکھا جو صرف اس وقت ایک عاشق کے چہرے پر ہو سکتا ہے۔ میں نے ہانپتے ہوئے کہا، "عمر... تم مجھے پاگل کر دو گے... تمہاری زبان کا یہ انداز... مجھے ختم کر رہا ہے..." میں اس وقت صرف تمہاری زبان اور تمہارے پیار کا محتاج ہو چکا تھا۔
+‎[...] عمر میرے اس شہد سے تر اور تپتے ہوئے ڈامبھے کو اپنے منہ میں بھر چوسنے لگا۔ عمر اسے اتنی شدت سے چوس رہا تھا کہ عمر کے گال اندر کی طرف دھنس رہے تھے اور عمر کی زبان میرے ڈامبھے کے سر کو بار بار چاٹ رہا تھا۔ عمر نے اپنا منہ پورا کھول کر میرے موٹے تگڑے ڈامبھے کو اپنے حلق تک اتارنے کی کوشش کی، تاکہ مجھے وہ گہرا احساس ہو سکے۔ میں عمر کی اس لذت سے تڑپ رہا تھا، میرے ہاتھ عمر کے بالوں میں گڑھے ہوئے تھے۔ اچانک عمر نے ہانپتے ہوئے، میری آنکھوں میں آنکھیں ڈال کر کہا: *"عثمان... اب بس صبر نہیں ہو رہا... میری ڈھام نودو 
+‎مجھے ابھی اسی وقت میری ڈھام میں تم اپنا یہ گرم ڈامبھا اتار دو
+‎عمر کی یہ پکار سن کر میرے اندر کی شہوت آگ بن کر پھٹ پڑی۔ عمر فوراً بیڈ پر گھٹنوں کے بل جُھک کیا اور  میں عمر کے پیچھے کھڑا ہوا، عمر کے کولہوں کو مضبوطی سے پکڑا اور اپنا سخت اور لیس دار ڈامبھا عمر کی ڈھام کے دہانے پر رگڑا۔ میں نے ایک زوردار جھٹکا دیا اور اپنا پورا ڈامبھا عمر کی تنگ ڈھام کے اندر اتار دیا۔ عمر کے ایک  آہ "آہہہہہ!" لذت بھری چیخ نکلی۔ میں نے عمر کی کمر کو جکڑ لیا اور پیچھے سے زور زور سے عمر کی ڈھام میں اپنا ڈامبھا مارنا شروع کر دیا۔ ہر جھٹکے کے ساتھ عمر کا جسم آگے کی طرف جھک جاتا۔
+‎میں نے عمر کو اپنی طرف موڑ لیا اور عمر کو ڈامبھے کی سواری کیلئے تیار کروں۔ عمر بیڈ پر میرے اوپر بیٹھ گئے اور اپنا پورا وزن میرے ڈامبھے پر ڈال دیا۔ عمر خود ہی اوپر نیچے ہونے لگا، عمر کی ڈھام میرے ڈامبھے کو مضبوطی سے جکڑے ہوئے تھی۔ عمر اوپر نیچے ہو رہا تھا اور میں نیچے سے عمر کے کولہوں کو پکڑ کر عمر کو اپنی طرف کھینچ رہا تھا تاکہ جھٹکے مزید گہرے ہوں۔ عمر کے سینے کا اتار چڑھاؤ اور عمر کی ہانپتی ہوئی آواز کمرے میں گونج رہی تھی۔
+‎آخر میں، 
+‎نے تمہیں بانہوں میں بھر لیا عمر مستی میں سیدھا لیٹ گیا، میں عمر کے اوپر آ گیا اور عمر کی ٹانگوں کو اپنے کندھوں پر رکھ کر پوری قوت سے عمر کی ڈھام میں اپنا ڈامبھا اتارنے لگا۔ یہ ندائی بہت تیز اور گہری تھی۔ عمر کی گانڈ میرے ڈامبٹ کے ہر وار کو محسوس کر رہی تھی۔ میں اب کنٹرول کھو رہا تھا۔ میرا جسم کانپ رہا تھا اور میرا ڈامبھا عمر کی ڈھام کے اندر پھڑک رہا تھا۔
+‎میں نے عمر کو زور سے گلے لگایا اور کہا، *"عمر... میں نکلنے والا ہوں... بہت زیادہ نکلنے والا ہے!"* میں نے آخری چند زوردار جھٹکے مارے اور میرا **"ڈامبھا کا گرم پانی"** عمر کی ڈھام کے اندر ایک طوفان کی طرح نکلنے لگا۔ میں نے اپنا سارا گرم مادہ عمر کی ڈھام کی گہرائیوں میں چھوڑ دیا۔ میں تھک کر عمر کے اوپر گر گیا، ہم دونوں کی سانسیں تیز تھیں اور کمرے میں صرف ہماری ہانپنے کی آوازیں تھیں۔ وہ رات ہماری زندگی کی سب سے پرسکون اور جنونی رات تھی۔
+‎
+‎دوستو اگر اس کہانی میں آپ کو کیا پسند آیا وہ کمنٹ ضرور کرنا تاکہ میں اگلا حصہ شیئر کر سکوں
+‎اپنا خیال رکھنا بائے 
+‎`;
+
+    // آٹو پیراگراف جادوئی فلٹر (تقریباً 10 لائنوں / مناسب لمبائی کے پیراگراف بناتا ہے)
+    function renderAutoParagraphs(rawText) {
+      const container = document.getElementById("autoStoryContainer");
+      container.innerHTML = "";
+
+      const cleaned = rawText
+        .replace(/\r\n/g, "\n")
+        .split(/\n+/)
+        .map(line => line.trim())
+        .filter(Boolean);
+
+      // جملوں یا وقفوں کے حساب سے ٹکڑے بنانا تاکہ پیراگراف بہت لمبا یا بہت چھوٹا نہ ہو
+      const chunks = [];
+      const targetCharsPerBlock = 260; // تقریباً 8 سے 10 لائنوں کے برابر گنجائش
+      let currentBlock = "";
+
+      for (const line of cleaned) {
+        const parts = line.split(/(?<=[،.!?۔؟])\s+/);
+        for (const part of parts) {
+          if (!part.trim()) continue;
+          const candidate = currentBlock ? `${currentBlock} ${part.trim()}` : part.trim();
+          if (candidate.length > targetCharsPerBlock && currentBlock.length > 0) {
+            chunks.push(currentBlock.trim());
+            currentBlock = part.trim();
+          } else {
+            currentBlock = candidate;
+          }
+        }
+      }
+
+      if (currentBlock.trim()) {
+        chunks.push(currentBlock.trim());
+      }
+
+      chunks.forEach(textBlock => {
+        const p = document.createElement("p");
+        p.className = "story-para";
+        p.textContent = textBlock;
+        container.appendChild(p);
+      });
+    }
+
+    // لائک کاؤنٹر لاجک
+    const LIKE_KEY = `likes_${STORY_SLUG}`;
+    const LIKED_FLAG = `liked_${STORY_SLUG}`;
+
+    function initLikes() {
+      const savedLikes = parseInt(localStorage.getItem(LIKE_KEY) || "0", 10);
+      const isLiked = localStorage.getItem(LIKED_FLAG) === "true";
+      document.getElementById("likeCount").textContent = savedLikes;
+      if (isLiked) {
+        document.getElementById("likeBtn").classList.add("liked");
+      }
+    }
+
+    function toggleLike() {
+      let count = parseInt(localStorage.getItem(LIKE_KEY) || "0", 10);
+      const isLiked = localStorage.getItem(LIKED_FLAG) === "true";
+      const btn = document.getElementById("likeBtn");
+
+      if (!isLiked) {
+        count += 1;
+        localStorage.setItem(LIKED_FLAG, "true");
+        btn.classList.add("liked");
+      } else {
+        count = Math.max(0, count - 1);
+        localStorage.setItem(LIKED_FLAG, "false");
+        btn.classList.remove("liked");
+      }
+
+      localStorage.setItem(LIKE_KEY, String(count));
+      document.getElementById("likeCount").textContent = count;
+    }
+
+    // لائیو کمنٹ باکس لاجک (ڈیفالٹ کمنٹ کے ساتھ)
+    const COMMENT_KEY = `comments_${STORY_SLUG}`;
+    const DEFAULT_COMMENT = {
+      name: "قاری",
+      text: "دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا"
+    };
+
+    function getComments() {
+      const raw = localStorage.getItem(COMMENT_KEY);
+      if (!raw) {
+        const initial = [DEFAULT_COMMENT];
+        localStorage.setItem(COMMENT_KEY, JSON.stringify(initial));
+        return initial;
+      }
+      try {
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) && parsed.length > 0 ? parsed : [DEFAULT_COMMENT];
+      } catch {
+        return [DEFAULT_COMMENT];
+      }
+    }
+
+    function renderComments() {
+      const listEl = document.getElementById("commentList");
+      const comments = getComments();
+      listEl.innerHTML = "";
+
+      comments.forEach(item => {
+        const box = document.createElement("div");
+        box.className = "comment-item";
+
+        const author = document.createElement("div");
+        author.className = "comment-author";
+        author.textContent = item.name || "قاری";
+
+        const body = document.createElement("div");
+        body.className = "comment-text";
+        body.textContent = item.text;
+
+        box.appendChild(author);
+        box.appendChild(body);
+        listEl.appendChild(box);
+      });
+    }
+
+    function addComment(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById("commenterName");
+      const textInput = document.getElementById("commentInput");
+
+      const nameVal = nameInput.value.trim() || "قاری";
+      const textVal = textInput.value.trim();
+      if (!textVal) return;
+
+      const comments = getComments();
+      comments.unshift({ name: nameVal, text: textVal });
+      localStorage.setItem(COMMENT_KEY, JSON.stringify(comments));
+
+      textInput.value = "";
+      renderComments();
+    }
+
+    // سیکیورٹی / کاپی و شارٹ کٹ بلاک
+    document.addEventListener("keydown", function (e) {
+      if (
+        (e.ctrlKey && ["c", "u", "s", "a", "x"].includes(e.key.toLowerCase())) ||
+        e.key === "F12"
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    renderAutoParagraphs(RAW_STORY_TEXT);
+    initLikes();
+    renderComments();
+  </script>
+</body>
+<script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
+</html>
