@@ -87,6 +87,151 @@
     </div>
 
     <div class="blog-container">
+<!-- ہوم پیج کارڈ: خاموش رات کا شور -->
+<div class="home-story-card" data-story-id="Khamoush-Raat-Ka-Shor" oncontextmenu="return false;">
+  <a href="Khamoush-Raat-Ka-Shor.html" class="card-thumb-link">
+    <div class="card-thumb-box">
+      <img src="file_0000000074b882118f21d725f96571a8.png" alt="خاموش رات کا شور" />
+    </div>
+  </a>
+
+  <h3 class="card-story-title">
+    <a href="Khamoush-Raat-Ka-Shor.html">خاموش رات کا شور</a>
+  </h3>
+
+  <div class="card-like-row">
+    <button type="button" class="card-like-btn" onclick="toggleHomeCardLike('Khamoush-Raat-Ka-Shor', this)">
+      <span>❤️ لائک</span>
+      <span class="card-like-count" id="cardLikes_Khamoush-Raat-Ka-Shor">0</span>
+    </button>
+  </div>
+
+  <p class="card-excerpt" id="cardExcerpt_Khamoush-Raat-Ka-Shor">
+    ھیلو دوستو میرا نام عثمان ہے میرا تعلق ایک متوسط گھرانے سے ہے، میرے گھر میں میرے والدین اور ایک چھوٹی بہن ہے میں ایک سادہ سا لڑکا تھا، لیکن میری زندگی اس دن بدل گئی جب میری ملاقات
+  </p>
+
+  <a href="Khamoush-Raat-Ka-Shor.html" class="card-read-btn">کہانی پڑھیں</a>
+</div>
+
+<style>
+  .home-story-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #000000;
+    border: 2px solid #ff007f;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 14px auto;
+    text-align: center;
+    color: #ffffff;
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Tahoma, sans-serif;
+    box-shadow: 0 0 18px rgba(255, 0, 127, 0.22);
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  .card-thumb-box {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid #ff007f;
+    background-color: #050505;
+    margin-bottom: 12px;
+  }
+
+  .card-thumb-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    pointer-events: none;
+    -webkit-user-drag: none;
+  }
+
+  .card-story-title {
+    margin: 6px 0 10px;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .card-story-title a {
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  .card-like-row {
+    display: flex;
+    justify-content: center;
+    margin: 8px 0 14px;
+  }
+
+  .card-like-btn {
+    background-color: #ff007f;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .card-excerpt {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.95;
+    text-align: center;
+    margin: 0 0 16px;
+  }
+
+  .card-read-btn {
+    display: inline-block;
+    background-color: #ff007f;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 9px 24px;
+    border-radius: 10px;
+  }
+</style>
+
+<script>
+  (function () {
+    const slug = "Khamoush-Raat-Ka-Shor";
+    const likeKey = `likes_${slug}`;
+    const likedKey = `liked_${slug}`;
+    const countEl = document.getElementById(`cardLikes_${slug}`);
+    if (countEl) {
+      countEl.textContent = localStorage.getItem(likeKey) || "0";
+    }
+
+    window.toggleHomeCardLike = function (storySlug, btnEl) {
+      let count = parseInt(localStorage.getItem(`likes_${storySlug}`) || "0", 10);
+      const isLiked = localStorage.getItem(`liked_${storySlug}`) === "true";
+
+      if (!isLiked) {
+        count += 1;
+        localStorage.setItem(`liked_${storySlug}`, "true");
+      } else {
+        count = Math.max(0, count - 1);
+        localStorage.setItem(`liked_${storySlug}`, "false");
+      }
+
+      localStorage.setItem(`likes_${storySlug}`, String(count));
+      const targetCount = document.getElementById(`cardLikes_${storySlug}`);
+      if (targetCount) targetCount.textContent = count;
+      if (btnEl) btnEl.classList.toggle("liked", !isLiked);
+    };
+  })();
+</script>
 <!-- کہانی کارڈ آغاز: رینے کیلئے ایک ھی کمرہ تھا -->
 <div class="story-card" oncontextmenu="return false;" style="background-color:#050505; border:2px solid #ff007f; border-radius:15px; padding:18px; margin:20px auto; max-width:500px; text-align:center; color:#ffffff; font-family:'Noto Nastaliq Urdu', serif; box-shadow:0 0 15px rgba(255,0,127,0.35); user-select:none;">
     
