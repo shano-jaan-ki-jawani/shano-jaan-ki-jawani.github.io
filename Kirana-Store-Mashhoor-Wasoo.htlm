@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>کریانا اسٹور مشہور واسُو - شنو جان کی جوانی</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 12px;
+      background: #0a0a0a;
+      color: #ffffff;
+      font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", Tahoma, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .story-card {
+      width: 100%;
+      max-width: 720px;
+      background: #050505;
+      border: 2px solid #ff007f;
+      border-radius: 18px;
+      padding: 20px 18px 28px;
+      text-align: center;
+      box-shadow: 0 0 24px rgba(255, 0, 127, 0.25);
+    }
+
+    .thumb-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 2px solid #ff0066;
+      background: #000000;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    .story-title {
+      margin: 18px 0 12px;
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .like-btn {
+      background: #ff007f;
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 26px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 22px;
+      box-shadow: 0 0 14px rgba(255, 0, 127, 0.45);
+    }
+
+    .like-btn.liked {
+      background: #ff0066;
+      outline: 2px solid #ffffff;
+    }
+
+    #story-container {
+      width: 100%;
+      text-align: center;
+    }
+
+    .story-paragraph {
+      color: #ffffff;
+      font-size: 1.45rem;
+      line-height: 2.35;
+      font-weight: 700;
+      margin: 0 auto 22px;
+      padding: 14px 12px;
+      border-bottom: 1px dashed rgba(255, 0, 127, 0.35);
+      text-align: center;
+      white-space: pre-line;
+    }
+
+    .comment-box-wrap {
+      margin-top: 26px;
+      background: #000000;
+      border: 2px solid #ff007f;
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .comment-heading {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ff66b2;
+    }
+
+    .live-comment {
+      background: #111111;
+      border: 1px solid #ff0066;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .comment-input {
+      width: 100%;
+      min-height: 92px;
+      background: #050505;
+      color: #ffffff;
+      border: 2px solid #ff007f;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 1rem;
+      font-family: inherit;
+      resize: vertical;
+      text-align: center;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .telegram-btn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 28px;
+      background: #0088cc;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      box-shadow: 0 0 14px rgba(0, 136, 204, 0.45);
+    }
+
+    .labels-wrap {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .label-pill {
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .lbl-1 { background: #e91e63; }
+    .lbl-2 { background: #9c27b0; }
+    .lbl-3 { background: #3f51b5; }
+    .lbl-4 { background: #009688; }
+    .lbl-5 { background: #ff5722; }
+    .lbl-6 { background: #795548; }
+
+    .home-btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 30px;
+      background: linear-gradient(135deg, #ffd700, #d4af37);
+      color: #000000;
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      box-shadow: 0 0 16px rgba(255, 215, 0, 0.45);
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+  <article class="story-card">
+    <div class="thumb-wrap">
+      <img src="file_00000000d340821187d1ec0c4e6b34ca.png" alt="کریانا اسٹور مشہور واسُو" draggable="false" />
+    </div>
+
+    <h1 class="story-title">کریانا اسٹور مشہور واسُو</h1>
+
+    <button type="button" class="like-btn" id="likeBtn" onclick="toggleLike()">
+      <span>❤️ لائک</span>
+      <span id="likeCount">0</span>
+    </button>
+
+    <textarea id="raw-story" style="display:none;">‎Kirana Store Mashhoor Wasoo
+‎ھیلو دوستو کیسے ہیں آپ اج میں اپنی زندگی کا ایک راز بیان کر رھی ھوں اور میرے اس راز کے بیان کو میں نے نام دیا ھے 
+‎
+‎"کریانا اسٹور مشہور واسُو / جیا"
+‎جو میرے بچپن کا راز ھے واسُو یہ میں بچپن ھی سے دلنشین خوبصورت ھوں روپ رنگ جسم قد سے ایک دم ہری بھری خاتون ھوں مجھے آج بھی یاد ھے میں اپنی ممی اور پاپا کی لاڈلی تھی ممی پاپا کی آنکھوں کی نور ھوں مگر ھم غریب بھی تھے پاپا محنت کرتے کماتے لیکن غریب ھی تھے خیر مجھے پیار سے جیا کہتے ہیں میرا نام ھی جیا ھے
+‎پاپا کے ساتھ راشن لینے جاتی اس کریانے والے کا نام واسُو ھے اور یہ واسُو 25/30 سال کا کیوٹ نوجوان تھا پاپا کے ساتھ واسُو سے راشن لیتے تھے 
+‎
+‎واسُو میرے تعریف کرتا تھا جب میں پاپا کے ساتھ راشن لینے آتی تھی واسُو مجھے بچوں جیسا پیار کرتا تھا مطلب شفقت سے سر پر ہاتھ پھیر لیتا گالوں کو تھپتھپا کر اچھی بات بول دیتا جس میں اور پاپا ہنس دیتے پاپا کی بہت عزت کرتا ایک دن ممی نے راشن لانے کو کہا پاپا نے ممی سے کہا اس کے پہلے ادھار دینے ہیں وہ نہیں دے گا لیکن امی نے لیسٹ دیتے ھوئے کہا مجھے پتا نہیں بس لے کر آؤں پاپا سوچ میں 
+‎
+‎پڑ گیا امی نے کہا پھر کھانا کیسے بنے گا پھر بتاؤ میں دونوں کو پریشان دیکھ کر بولی پاپا میں ساتھ چلتی ھوں میں ریکویسٹٹ کروں گی راشن دے دے گا اگلے مہینے دے دینگے ممی نے کہاں جیا تم اس سے ریکویسٹ کرنا پاپا نے کہاں ہاں ھم کوشش کریں چلو جیا اور میں پہلی بار پاپا کے ساتھ آئی اسٹور تو پورا جرنل اسٹور تھا پاپا نے واسُو سے باتیں کر رہا تھا واسُو مجھے شفقت بھری نظروں سے دیکھتا  پاپا کے ساتھ بات کو جواب بھی دیتا واسُو پاپا سے بول رہا تھا پہلے کے پیسے دو پھر راشن راشن لو دونوں میں بہت بھیس ھوئی واسُو نے پاپا سے کہا یہ لڑکی بیٹی ھے آپ کی پاپا نے مسکرا کر کہا ہاں واسُو میری بیٹی جیا ھے واسُو نے کہا کیا نام ھے میں نے کہا میرا نام جیا ھے پلز ہمیں راشن دی دیں واسُو نے میری اپیل پر پاپا سے کہا اچھا آجاؤں چائے پلاتا ھوں راشن دیتا ھوں پاپا واسُو کی تعریف کرنے لگا ھم بیٹھے پاپا نے راشن کی لیسٹ نکال کر دی راشن دینے لگا باتیں بھی چل رھی تھی واسُو ہر بات میں میری تعریف کر رہا تھا واسُو نے پاپا سے ہستے کہا جیا آئے گی تو راشن دوں گا اور پچھلا سب معاف کر دیا میں نے اسی کی بہت تعریف کی ایک ھی ملاقات میں ھم اچھے دوست بھی بن گئے جب پچھلا قرضہ معاف ھوتا پاپا نے سنا تو کہا ٹھیک ھے اب سے صرف جیا آئے گی واسُو نے کہا لگتا ھے تم میری دوکان خالی کرنا چاہتے ھوں پاپا نے کہا یار کچھ دنوں سے کام مل نہیں رہا واسُو نے کہا چلو کوئی بات نہیں جیا قدم میرے رزق میں اضافہ کریں گے خیر ھم راشن لے کر گھر آئے ممی خوش ھو گئی ساری بات چسکے شرات سے بات بتائی کے واسُو مان گیا الٹا پچھلا قرضہ معاف بھی کر دیا ممی سے کہا آج سے میں لینے جایا کروں گی ممی بولی ہاں
+‎
+‎ہاں ٹھیک ھے پاپا تو کام پر ھوتا ھے اب تم لایا کرو میں پاپا کو بولتی یا ممی کچھ بولتی یا پاپا کو کچھ منوانا چاہتا تو میں لینے آتی واسُو مجھے بہت سی چیزیں بھی دیتا باتیں بھی کرتا شفقت سے ہاتھ پھیرتا اب میں دن میں کچھ نہ کچھ لینے بہت بار جاتی میں اور واسُو گھل مل گئے واسُو واسُو کہتا جیا تم نے کھانے کیلئے جو لینا ھے فری ھے جتنی لو سب فری ھے جب کبھی اسٹور پر رش ھوتا کبھی کوئی نہیں ھوتا تھا کبھی ایک ایک یا دو کے بعد کوئی نہیں آتا تھا واسُو اور میں مستی مزاک کرتے تھے میں واسُو کو تنگ بہت کرتی تھی پھر راشن کی لیسٹ لے کر آئی واسُو نے کہا جیا اگر تیرا پاپا آتا تو میں نہ دیتا تم آئی ھو تو میں دے دیتا ھوں تمہارے لیئے یہ فری ھے پیار سے کہا میری ایک بات مانے گی اس دن گلی میں سناٹا تھا اسٹور پر بھی کوئی نہیں تھا اپنے ڈامبھے کو ہاتھ سے دبا کر کہا اس کو پکڑ کر سہلاؤ میں نے واسُو کوئی آگیا تو کہا تم فکر نہ کرو میں باہر نظر رکھتا ھوں میری نظر پڑی تو واسُو کا ڈامبھا پھولا ھوا نظر آرہا تھا میں نے اپنے سے پکڑ لیا کچھ دیر میں موٹا تازہ لمبا صحت مند کھڑا ھو گیا ہاتھ میں موٹے لمبے تگڑے ٹائٹ ڈامبھے کو پہلی بار ہاتھ میں سہلانے کا مزہ آرہا تھا بہت دیر بعد کسٹومر آنے لگے کوئی دو گھنٹے بعد میں راشن لیا واسُو نے کہا جیا آج سے یہ اسٹور تمہارا ھے سب دوں گا پھر میرے ھونٹ چوسنے لگا مجھے بھی بہت مزہ آرہا تھا میں بھی بھرپور ساتھ دے رھی تھی بار بار میں اس کا ڈامبھا پکڑ لیتی میری پُوندی کو بھی سہلا لیتا 
+‎
+‎اسی طرح مجھے مزہ آتا میں بار بار واسُو سے دن میں کتنی بار چکر لگاتی سامان لیتی واسُو سے مست رہتی واسُو اب راشن فری دینے لگا لیکن واسُو امیر بہت تھا واسُو کے بہت سے  اسٹور تھے واسُو نے نے یہ نیا کھولا تھا باقی اسٹوروں میں نوکر تھے جب میں سامان لینے آتی واسُو کا ڈامبھا سویا ھوا ھوتا میں اسے خود ھی پکڑ پکڑ کر کھڑا کر دیتی پھر میں کسٹومر کو سامان بھی دینے لگی ھم کھڑے ھوتے اور سامان 
+‎
+‎دیتے واسُو کا ڈامبھا فل ٹائٹ ھوتا میرے ڈھام کے ستھلوں میں گھس جاتا مجھے بہت مزہ آتا میں واسُو مستی میں ھوتا پیسے بھی دیتا میں بھی پانچ سو سے ایک ہزار تک مانگ لیتی  واسُو دے دیتا یا جلدی میں ھوتی جتنی مانگتی اتنے دے دیتا اف تک نہ کرتا جب میرا من کرتا تھا واسُو سے مزے لینے کیلئے تو میں واسُو کے ڈامبھے کو سونے نہیں دیتی تھی 
+‎
+‎جو سامان لاتی راشن تک فری میں پاپا ممی کو بتاتی پاپا ممی تعریف کرتے واسُو کے ہمارا کتنا خیال رکھتا ھے واسُو کو بتاتی کے میرے ممی پاپا تمہاری تعریف کرتے ہیں واسُو کہتا جیا یہ سب تیرے لیئے ھے جب کوئی نہیں ھوتا تھا اسٹور میں تو واسُو میرے ڈھام کے پٹھوں میں ڈامبھا خوب رگڑتا مجھے بانہوں میں بھر لیتا میں بھی واسُو کو بھر لیتی بھرپور ساتھ دیتی کبھی میری آگے سے رگڑتا کبھی پیسے سے میں کپڑوں کے اوپر واسُو کے ڈامبھے کو چومتی واسُو منہ میں لینے کو کہتا میں کپڑے ساتھ منہ لیتی میں نے کہا ایک بار یہ دیکھاؤ واسُو نے کپڑے نکال کر مجھے اپنا ڈامبھا دیکھایا پہلی بار ڈامبھا دیکھا مجھے پیارا لگا واسُو نے کہا منہ لے میں کچھ دیر منہ لے کر چوسی پھر واسُو نے کسٹومر کا بتایا میں ہٹ گئی کسٹومر چلا گیا ھم پیار کرنے لگے واسُو نے کہا جیا تم میرے خالی مکان پر چلو میں کہا کہاں ھے کہا ھم گاڑی پر چلیں گے گھر بھی چھوڑ دوں گا میں بولی ٹھیک کل کا پروگرام رکھا 
+‎
+‎واسُو کے ساتھ مجھے بہت مزہ آتا تھا پھر دوسرے دن واسُو مجھے ایک مکان میں لایا جو بہت ھی اچھا تھا میں بھی واسُو سے پیار کی بیقرار تھی ھم اتنے پیار میں مست ھوئے کے بنا کپڑوں کے میری پوندی چومنے لگا میری پُوندی کے ہونٹوں میں اپنے ڈامبھے کا سر رگڑنے لگا انگلی گھماتا کر بھی کہتا کیسا لگ رہا ھے مجھے بہت مزہ آرہا تھا 
+‎میں بولی اندر کرو واسُو نے کہا جیا مر جائے گی میں بولی نہیں واسُو کچھ نہیں ھوتا واسُو نے کہا سوچ لے کچھ ھو گیا تو مجھے پھنسوا نہ دینا میں بولی واسُو مجھے لینا ھے 
+‎
+‎واسُو نے کہا اچھا تو مر نہیں جہاں درد ھو بتا دینا جہاں تمہیں درد ھوگا اس سے آگے نہیں کروں میں بولی ٹھیک ھے تو اندر کر بس پھر واسُو نے میری بات مانی اور میں پورا اتار لیا بس پھر تو واسُو نے مجھے پاگل کر دیا میں بس واسُو کی تھی پھر تین بار واسُو کے رس نکلا بہت مزہ آیا
+‎
+‎اس کے بعد واسُو راز کرتے وقت وھی گزارتے میں تو زندگی انجوائے کرنے لگے گھر واسُو چلتا پاپا بھی کماتا پیسہ ھی پیسا تھا پانچ ماہ ھو گئے واسُو سے نودنی کرتے ھوئے واسُو گھر بھی آتا ھم وقت بھی گزارتے زندگی کا مزہ واسو تھا بس 
+‎
+‎اتنے میں میں پریگننٹ ھو گئی واسُو کو بتایا واسُو نے کہا ھونے دو میں سنبھال لوں گا وقت گزرتے میں خود میں پیٹ کی کیفیت دیکھ کر پیٹ بڑھ رہا تھا ممی پاپا نے پوچھا کہ کیا جواب دو گی واسُو بتاتی کے مجھ سے پوچھیں گے تو مگر واسُو کہتا ھونے دو آخر پیٹ بڑھ گیا ممی پاپا کو یعقین ھو گیا کے میں پریگننٹ ھوں میری کیفیت دیکھ کر پوچھا یہ کیوں کیا کس کا ھے 
+‎
+‎میں نے کہا واسُو کا ھے پاپا غصہ سے باہر چلے گئے کچھ دن حالات ٹھیک نہ رھے واسُو کچھ دن بعد گھر آیا شام کے وقت تو پاپا سے ملے پاپا نے کہا وہ تمہیں پتا بھی تھا یہ ماں بننے والے ھے ایسا تم نے کیوں کیا اب یہ کہاں جائے گے 
+‎
+‎واسُو نے کہا تم چاھوں تو اس میں شادی کر لیتا ھوں یہ بھی لکھ دیتا ھوں میری ہر چیز کی جیا وارث ھے اس کے بعد بچے ہیں پاپا میں امی خوشی سے ہستے آنکھو میں آنسوں تھے 
+‎
+‎پھر واسُو میں نے کورٹ سے شادی کر لی واسُو صرف مجھے خوش رکھتا پیسہ بھی خوب کما رہا تھا میری زندگی پُر سکون ھو گئی سچ میں 
+‎
+‎دوسرے پارٹ کیلئے مجھے کمنٹ کریں شکریہ 
+‎</textarea>
+    <div id="story-container"></div>
+
+    <section class="comment-box-wrap" aria-label="لائیو کمنٹ باکس">
+      <h2 class="comment-heading">لائیو کمنٹس</h2>
+      <div id="liveCommentsList">
+        <div class="live-comment">دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</div>
+      </div>
+      <textarea
+        id="commentBox"
+        class="comment-input"
+        placeholder="یہاں اپنا کمنٹ لکھیں..."
+        onkeydown="handleLiveComment(event)"
+      >دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</textarea>
+    </section>
+
+    <a class="telegram-btn" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+      Join Telegram
+    </a>
+
+    <div class="labels-wrap">
+      <a class="label-pill lbl-1" href="#label-stories">کہانیاں</a>
+      <a class="label-pill lbl-2" href="#label-secret">راز</a>
+      <a class="label-pill lbl-3" href="#label-wasoo">واسُو</a>
+      <a class="label-pill lbl-4" href="#label-kirana">کریانا اسٹور</a>
+      <a class="label-pill lbl-5" href="#label-episode">قسط 1</a>
+      <a class="label-pill lbl-6" href="#label-special">اسپیشل</a>
+    </div>
+
+<div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
+  <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
+  
+  <div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; line-height:36px;">
+
+<a href="https://shano-jaan-ki-jawani.github.io/wao-ya-to-asili-lagta-he.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">واؤ یہ تو اصلی لگتا ھے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/rasm-ka-ek-atot-bandhan.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:5px;">رسم کا ایک اٹوٹ بندھن</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/gaon-ki-saqt-garmi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گاؤں کی سخت گرمی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/khud-ko-barbad-kar-diya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں نے خود کو برباد کر دیا</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/meri-zandgi-ki-nayi-sabah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری زندگی کی نئی صُبح</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ashesh-ki-ek-adat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اشیش کی ایک عادت تھی</a>
+    <a href="https://shano-jaan-ki-jawani.github.io/ajeeb-sa-khuf-or-kashash.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">عجیب سا خوف اور کشش</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ameron-min-shadi.html" style="background:#111; color:#ffcc99; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">امیروں میں شادی</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ek-din-papa-ghar-aaye.html" style="background:#111; color:#99ff99; border:1px solid #00c853; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ایک دن پاپا گھر آئے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/padosiyon-ka-khayal-rakhana-chahiye.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پڑوسیوں کا خیال رکھنا چاہیے</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Ab-Ja-Kar-Pata-Chala-Sakoon-Ka.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اب جاکر پتا چلا سکون کا</a>
+<a href="https://shano-jaan-ki-jawani.github.io/wah-ek-anokh-raat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ ایک انکھوکی رات تھی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/chaht-ki-tamana-pori-hoi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">چاہت کی تمنّا پوری ھوئی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/trin-ka-wuh-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ٹرین کا وہ سفر</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Bhai-ke-sath-devar-ne-dekh-liya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">بھائی کے ساتھ دیور نے دیکھ لیا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/tanhi-ka-safar-or-adhora-lmas.html" style="background:#111; color:#80d8ff; border:1px solid #2979ff; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">تنہائی کا سفر اور ادھورا لمس</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/doctor-sufra-or-zuba.html" style="background:#111; color:#ffff99; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ڈاکٹر صُفرا اور زُوبا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/meri-sahali-ka-cut-beta.html" style="background:#111; color:#ffb3ff; border:1px solid #d500f9; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری سہیلی کا کیوٹ بیٹا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/maya-prakash-aur-main.html" style="background:#111; color:#99ffff; border:1px solid #00bfa5; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">مایا پرکاش اور میں</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/damad-ki-parm-para.html" style="background:#111; color:gold; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">داماد کی پرم پرا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/papa-ke-guzarne-ke-baad.html" style="background:#111; color:#ff8a80; border:1px solid #ff3d00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پاپا کے گزرنے کے بعد</a>
+<a href="https://shano-jaan-ki-jawani.github.io/ek-posheedah-khuahish.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 16px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:4px;">ایک پوشیدہ خواہش</a>
+<a href="https://shano-jaan-ki-jawani.github.io/talaq-ke-bad-min-ghar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">طلاق کے بعد میں گھر آگئی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/muhabbat-or-lazzat-ka-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">محبت اور لذت کا سفر</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/Woh-Raat-Nahi-Bhooli.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ رات نہیں بھولی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ghar-ka-khufiya-rishtah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گھر کا خفیہ رشتہ</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/mere-ishq-ki-dastan.html" style="background:#111; color:#ffcc00; border:1px solid #ffcc00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:15px; font-weight:bold;">میرے عشق کی داستان</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/shehr-ki-wah-raatin.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">شہر کی وہ راتیں</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/min-patni-thi-magar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں پتنی تھی مگر</a>
+
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
+  </div>
+</div>
+    <a class="home-btn" href="index.html">🏠 ہوم پیج</a>
+  </article>
+
+  <script>
+    // سیکیورٹی لاک: کاپی، کٹ، پیسٹ، ڈریگ اور شارٹ کٹس بلاک
+    ["copy", "cut", "paste", "dragstart", "selectstart"].forEach((evt) => {
+      document.addEventListener(evt, (e) => {
+        if (e.target && e.target.id === "commentBox" && evt === "paste") return;
+        e.preventDefault();
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && ["c", "u", "s", "a", "x"].includes(e.key.toLowerCase())) {
+        if (document.activeElement && document.activeElement.id === "commentBox" && e.key.toLowerCase() === "a") return;
+        e.preventDefault();
+      }
+    });
+
+    // آٹو پیراگراف فلٹر: ہر 10 لائنوں/جملوں کا ایک پیراگراف
+    (function autoParagraphFilter() {
+      const rawText = (document.getElementById("raw-story").value || "").trim();
+      const container = document.getElementById("story-container");
+      if (!rawText || !container) return;
+
+      const lines = rawText
+        .split(/\r?\n|(?<=[۔.!?])\s+/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      const chunkSize = 10;
+      for (let i = 0; i < lines.length; i += chunkSize) {
+        const p = document.createElement("p");
+        p.className = "story-paragraph";
+        p.textContent = lines.slice(i, i + chunkSize).join("\n");
+        container.appendChild(p);
+      }
+    })();
+
+    // گلابی لائک کاؤنٹر
+    const likeKey = "likes_Kirana_Store_Mashhoor_Wasoo";
+    let likes = parseInt(localStorage.getItem(likeKey) || "0", 10);
+    let isLiked = localStorage.getItem(likeKey + "_active") === "1";
+
+    function renderLikes() {
+      document.getElementById("likeCount").textContent = likes;
+      const btn = document.getElementById("likeBtn");
+      btn.classList.toggle("liked", isLiked);
+    }
+
+    function toggleLike() {
+      isLiked = !isLiked;
+      likes += isLiked ? 1 : -1;
+      if (likes < 0) likes = 0;
+      localStorage.setItem(likeKey, String(likes));
+      localStorage.setItem(likeKey + "_active", isLiked ? "1" : "0");
+      renderLikes();
+    }
+
+    function handleLiveComment(e) {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        const box = e.target;
+        const val = box.value.trim();
+        if (!val) return;
+        const item = document.createElement("div");
+        item.className = "live-comment";
+        item.textContent = val;
+        document.getElementById("liveCommentsList").appendChild(item);
+      }
+    }
+
+    renderLikes();
+  </script>
+</body>
+<script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
+</html>
