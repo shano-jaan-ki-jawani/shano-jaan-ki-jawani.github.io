@@ -2,213 +2,189 @@
 <html lang="ur" dir="rtl">
 <head>
 <script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>کریانا اسٹور مشہور واسُو - شنو جان کی جوانی</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      -ms-user-select: none;
-      user-select: none;
-      -webkit-touch-callout: none;
-    }
-
-    body {
-      margin: 0;
-      padding: 20px 12px;
-      background: #0a0a0a;
-      color: #ffffff;
-      font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", Tahoma, Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      min-height: 100vh;
-    }
-
-    .story-card {
-      width: 100%;
-      max-width: 720px;
-      background: #050505;
-      border: 2px solid #ff007f;
-      border-radius: 18px;
-      padding: 20px 18px 28px;
-      text-align: center;
-      box-shadow: 0 0 24px rgba(255, 0, 127, 0.25);
-    }
-
-    .thumb-wrap {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-      border-radius: 14px;
-      border: 2px solid #ff0066;
-      background: #000000;
-    }
-
-    .thumb-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      pointer-events: none;
-    }
-
-    .story-title {
-      margin: 18px 0 12px;
-      font-size: 1.9rem;
-      font-weight: 800;
-      color: #ffffff;
-      text-align: center;
-    }
-
-    .like-btn {
-      background: #ff007f;
-      color: #ffffff;
-      border: none;
-      border-radius: 999px;
-      padding: 10px 26px;
-      font-size: 1.1rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 22px;
-      box-shadow: 0 0 14px rgba(255, 0, 127, 0.45);
-    }
-
-    .like-btn.liked {
-      background: #ff0066;
-      outline: 2px solid #ffffff;
-    }
-
-    #story-container {
-      width: 100%;
-      text-align: center;
-    }
-
-    .story-paragraph {
-      color: #ffffff;
-      font-size: 1.45rem;
-      line-height: 2.35;
-      font-weight: 700;
-      margin: 0 auto 22px;
-      padding: 14px 12px;
-      border-bottom: 1px dashed rgba(255, 0, 127, 0.35);
-      text-align: center;
-      white-space: pre-line;
-    }
-
-    .comment-box-wrap {
-      margin-top: 26px;
-      background: #000000;
-      border: 2px solid #ff007f;
-      border-radius: 14px;
-      padding: 16px;
-      text-align: center;
-    }
-
-    .comment-heading {
-      margin: 0 0 10px;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #ff66b2;
-    }
-
-    .live-comment {
-      background: #111111;
-      border: 1px solid #ff0066;
-      border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 12px;
-      color: #ffffff;
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
-
-    .comment-input {
-      width: 100%;
-      min-height: 92px;
-      background: #050505;
-      color: #ffffff;
-      border: 2px solid #ff007f;
-      border-radius: 10px;
-      padding: 12px;
-      font-size: 1rem;
-      font-family: inherit;
-      resize: vertical;
-      text-align: center;
-      user-select: text;
-      -webkit-user-select: text;
-    }
-
-    .telegram-btn {
-      display: inline-block;
-      margin-top: 18px;
-      padding: 12px 28px;
-      background: #0088cc;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 999px;
-      font-size: 1.1rem;
-      font-weight: 700;
-      box-shadow: 0 0 14px rgba(0, 136, 204, 0.45);
-    }
-
-    .labels-wrap {
-      margin-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-    }
-
-    .label-pill {
-      padding: 7px 16px;
-      border-radius: 999px;
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: #ffffff;
-      text-decoration: none;
-    }
-
-    .lbl-1 { background: #e91e63; }
-    .lbl-2 { background: #9c27b0; }
-    .lbl-3 { background: #3f51b5; }
-    .lbl-4 { background: #009688; }
-    .lbl-5 { background: #ff5722; }
-    .lbl-6 { background: #795548; }
-
-    .home-btn {
-      display: inline-block;
-      margin-top: 22px;
-      padding: 12px 30px;
-      background: linear-gradient(135deg, #ffd700, #d4af37);
-      color: #000000;
-      text-decoration: none;
-      border-radius: 999px;
-      font-size: 1.15rem;
-      font-weight: 800;
-      box-shadow: 0 0 16px rgba(255, 215, 0, 0.45);
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کریانا اسٹور مشہور واسُو - شنو جان کی جوانی</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            margin: 0;
+            padding: 15px;
+            text-align: center;
+        }
+        .main-story-card {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: #050505;
+            border: 2px solid #ff007f;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.4);
+        }
+        .thumb-box {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid #ff007f;
+            margin-bottom: 15px;
+        }
+        .thumb-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none;
+        }
+        .story-title {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 10px 0;
+            text-shadow: 0 0 10px #ff007f;
+        }
+        .like-btn {
+            background: linear-gradient(45deg, #ff007f, #ff0055);
+            color: #ffffff;
+            border: none;
+            padding: 10px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 10px 0 25px 0;
+            box-shadow: 0 4px 15px rgba(255, 0, 127, 0.5);
+            font-family: inherit;
+        }
+        .like-btn:active {
+            transform: scale(0.95);
+        }
+        #story-content {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.3;
+            text-align: center;
+            padding: 10px;
+        }
+        #story-content p {
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed rgba(255, 0, 127, 0.3);
+        }
+        /* ہمیشہ کھلا اور لائیو کمنٹ باکس */
+        .comment-section {
+            margin-top: 30px;
+            border: 2px solid #ff007f;
+            border-radius: 12px;
+            padding: 15px;
+            background-color: #000000;
+        }
+        .comment-heading {
+            color: #ff007f;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .live-comment-display {
+            background-color: #111111;
+            border: 1px solid #ff007f;
+            border-radius: 8px;
+            padding: 12px;
+            color: #ffffff;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .comment-input {
+            width: 100%;
+            padding: 12px;
+            background-color: #0a0a0a;
+            border: 1px solid #ff007f;
+            border-radius: 8px;
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 16px;
+            text-align: center;
+            -webkit-user-select: text;
+            user-select: text;
+        }
+        /* ٹیلی گرام بٹن */
+        .telegram-btn {
+            display: inline-block;
+            background-color: #0088cc;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 50px;
+            margin: 25px 0;
+            box-shadow: 0 4px 12px rgba(0, 136, 204, 0.5);
+        }
+        /* رنگ برنگے گول لیبلز */
+        .labels-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .label-pill {
+            padding: 6px 16px;
+            border-radius: 50px;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .lbl-1 { background-color: #e91e63; }
+        .lbl-2 { background-color: #9c27b0; }
+        .lbl-3 { background-color: #3f51b5; }
+        .lbl-4 { background-color: #009688; }
+        .lbl-5 { background-color: #ff5722; }
+        .lbl-6 { background-color: #ff007f; }
+        /* گولڈ ہوم پیج بٹن */
+        .home-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ffd700, #ffa500);
+            color: #000000;
+            text-decoration: none;
+            font-size: 19px;
+            font-weight: bold;
+            padding: 12px 35px;
+            border-radius: 50px;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.5);
+        }
+    </style>
 </head>
-<body oncontextmenu="return false;">
-  <article class="story-card">
-    <div class="thumb-wrap">
-      <img src="file_00000000d340821187d1ec0c4e6b34ca.png" alt="کریانا اسٹور مشہور واسُو" draggable="false" />
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onpaste="return false;">
+
+<div class="main-story-card">
+    <!-- تھمب نیل 4:3 -->
+    <div class="thumb-box">
+        <img src="file_00000000d340821187d1ec0c4e6b34ca.png" alt="کریانا اسٹور مشہور واسُو">
     </div>
 
+    <!-- ٹائٹل -->
     <h1 class="story-title">کریانا اسٹور مشہور واسُو</h1>
 
-    <button type="button" class="like-btn" id="likeBtn" onclick="toggleLike()">
-      <span>❤️ لائک</span>
-      <span id="likeCount">0</span>
-    </button>
+    <!-- گلابی لائک بٹن -->
+    <button class="like-btn" onclick="addLike()">❤️ پسند کریں (<span id="like-count">142</span>)</button>
 
-    <textarea id="raw-story" style="display:none;">‎Kirana Store Mashhoor Wasoo
+    <!-- کہانی کا متن (یہاں پوری کہانی ایک ساتھ پیسٹ کریں، جاوا اسکرپٹ خود 10-10 لائنوں کے پیراگراف بنا دے گا) -->
+    <div id="raw-story" style="display:none;">
+‎Kirana Store Mashhoor Wasoo
 ‎ھیلو دوستو کیسے ہیں آپ اج میں اپنی زندگی کا ایک راز بیان کر رھی ھوں اور میرے اس راز کے بیان کو میں نے نام دیا ھے 
 ‎
 ‎"کریانا اسٹور مشہور واسُو / جیا"
@@ -243,35 +219,23 @@
 ‎پھر واسُو میں نے کورٹ سے شادی کر لی واسُو صرف مجھے خوش رکھتا پیسہ بھی خوب کما رہا تھا میری زندگی پُر سکون ھو گئی سچ میں 
 ‎
 ‎دوسرے پارٹ کیلئے مجھے کمنٹ کریں شکریہ 
-‎</textarea>
-    <div id="story-container"></div>
-
-    <section class="comment-box-wrap" aria-label="لائیو کمنٹ باکس">
-      <h2 class="comment-heading">لائیو کمنٹس</h2>
-      <div id="liveCommentsList">
-        <div class="live-comment">دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</div>
-      </div>
-      <textarea
-        id="commentBox"
-        class="comment-input"
-        placeholder="یہاں اپنا کمنٹ لکھیں..."
-        onkeydown="handleLiveComment(event)"
-      >دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</textarea>
-    </section>
-
-    <a class="telegram-btn" href="https://t.me/" target="_blank" rel="noopener noreferrer">
-      Join Telegram
-    </a>
-
-    <div class="labels-wrap">
-      <a class="label-pill lbl-1" href="#label-stories">کہانیاں</a>
-      <a class="label-pill lbl-2" href="#label-secret">راز</a>
-      <a class="label-pill lbl-3" href="#label-wasoo">واسُو</a>
-      <a class="label-pill lbl-4" href="#label-kirana">کریانا اسٹور</a>
-      <a class="label-pill lbl-5" href="#label-episode">قسط 1</a>
-      <a class="label-pill lbl-6" href="#label-special">اسپیشل</a>
     </div>
 
+    <div id="story-content"></div>
+
+    <!-- ہمیشہ کھلا اور لائیو کمنٹ باکس -->
+    <div class="comment-section">
+        <div class="comment-heading">💬 قارئین کے لائیو تبصرے</div>
+        <div id="comments-list">
+            <div class="live-comment-display">دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</div>
+        </div>
+        <input type="text" id="new-comment" class="comment-input" placeholder="یہاں اپنا تبصرہ لکھ کر Enter دبائیں..." onkeypress="postComment(event)">
+    </div>
+
+    <!-- نیلا ٹیلی گرام بٹن -->
+    <div>
+        <a href="https://t.me" target="_blank" class="telegram-btn">✈️ Join Telegram</a>
+    </div>
 <div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
   <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
   
@@ -333,80 +297,78 @@
     <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
   </div>
 </div>
-    <a class="home-btn" href="index.html">🏠 ہوم پیج</a>
-  </article>
+    <!-- رنگ برنگے گول لیبلز -->
+    <div class="labels-container">
+        <a href="#" class="label-pill lbl-1">شنو جان کی جوانی</a>
+        <a href="#" class="label-pill lbl-2">رومانوی کہانیاں</a>
+        <a href="#" class="label-pill lbl-3">سچی آپ بیتی</a>
+        <a href="#" class="label-pill lbl-4">مکمل اقساط</a>
+        <a href="#" class="label-pill lbl-5">تازہ ترین</a>
+        <a href="#" class="label-pill lbl-6">مقبول کہانیاں</a>
+    </div>
 
-  <script>
-    // سیکیورٹی لاک: کاپی، کٹ، پیسٹ، ڈریگ اور شارٹ کٹس بلاک
-    ["copy", "cut", "paste", "dragstart", "selectstart"].forEach((evt) => {
-      document.addEventListener(evt, (e) => {
-        if (e.target && e.target.id === "commentBox" && evt === "paste") return;
-        e.preventDefault();
-      });
+    <!-- گولڈ ہوم پیج بٹن -->
+    <div>
+        <a href="index.html" class="home-btn">🏠 ہوم پیج</a>
+    </div>
+</div>
+
+<script>
+    // لائک کاؤنٹر
+    let liked = false;
+    function addLike() {
+        if (!liked) {
+            let countEl = document.getElementById('like-count');
+            countEl.innerText = parseInt(countEl.innerText) + 1;
+            liked = true;
+        }
+    }
+
+    // لائیو کمنٹ شامل کرنے کا فنکشن
+    function postComment(e) {
+        if (e.key === 'Enter') {
+            let input = document.getElementById('new-comment');
+            let text = input.value.trim();
+            if (text !== "") {
+                let div = document.createElement('div');
+                div.className = 'live-comment-display';
+                div.innerText = text;
+                document.getElementById('comments-list').appendChild(div);
+                input.value = "";
+            }
+        }
+    }
+
+    // جادوئی آٹو پیراگراف فلٹر (ہر پیراگراف کو چھوٹے جملوں اور 10 لائنوں میں تقسیم کرتا ہے)
+    window.onload = function() {
+        const rawText = document.getElementById('raw-story').innerText.trim();
+        const container = document.getElementById('story-content');
+        
+        // جملوں یا الفاظ کے گروپس میں تقسیم
+        const words = rawText.split(/\s+/);
+        const wordsPerLine = 8; // ایک لائن میں تقریباً 8 الفاظ
+        const linesPerParagraph = 10; // ہر پیراگراف میں 10 لائنیں
+        
+        let lines = [];
+        for (let i = 0; i < words.length; i += wordsPerLine) {
+            lines.push(words.slice(i, i + wordsPerLine).join(' '));
+        }
+
+        for (let j = 0; j < lines.length; j += linesPerParagraph) {
+            let p = document.createElement('p');
+            p.innerHTML = lines.slice(j, j + linesPerParagraph).join('<br>');
+            container.appendChild(p);
+        }
+    };
+
+    // کی بورڈ شارٹ کٹس (Ctrl+C, Ctrl+U, F12) بلاک
+    document.addEventListener('keydown', function(e) {
+        if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'a')) {
+            e.preventDefault();
+        }
     });
+</script>
 
-    document.addEventListener("keydown", (e) => {
-      if ((e.ctrlKey || e.metaKey) && ["c", "u", "s", "a", "x"].includes(e.key.toLowerCase())) {
-        if (document.activeElement && document.activeElement.id === "commentBox" && e.key.toLowerCase() === "a") return;
-        e.preventDefault();
-      }
-    });
-
-    // آٹو پیراگراف فلٹر: ہر 10 لائنوں/جملوں کا ایک پیراگراف
-    (function autoParagraphFilter() {
-      const rawText = (document.getElementById("raw-story").value || "").trim();
-      const container = document.getElementById("story-container");
-      if (!rawText || !container) return;
-
-      const lines = rawText
-        .split(/\r?\n|(?<=[۔.!?])\s+/)
-        .map((s) => s.trim())
-        .filter(Boolean);
-
-      const chunkSize = 10;
-      for (let i = 0; i < lines.length; i += chunkSize) {
-        const p = document.createElement("p");
-        p.className = "story-paragraph";
-        p.textContent = lines.slice(i, i + chunkSize).join("\n");
-        container.appendChild(p);
-      }
-    })();
-
-    // گلابی لائک کاؤنٹر
-    const likeKey = "likes_Kirana_Store_Mashhoor_Wasoo";
-    let likes = parseInt(localStorage.getItem(likeKey) || "0", 10);
-    let isLiked = localStorage.getItem(likeKey + "_active") === "1";
-
-    function renderLikes() {
-      document.getElementById("likeCount").textContent = likes;
-      const btn = document.getElementById("likeBtn");
-      btn.classList.toggle("liked", isLiked);
-    }
-
-    function toggleLike() {
-      isLiked = !isLiked;
-      likes += isLiked ? 1 : -1;
-      if (likes < 0) likes = 0;
-      localStorage.setItem(likeKey, String(likes));
-      localStorage.setItem(likeKey + "_active", isLiked ? "1" : "0");
-      renderLikes();
-    }
-
-    function handleLiveComment(e) {
-      if (e.key === "Enter" && !e.shiftKey) {
-        e.preventDefault();
-        const box = e.target;
-        const val = box.value.trim();
-        if (!val) return;
-        const item = document.createElement("div");
-        item.className = "live-comment";
-        item.textContent = val;
-        document.getElementById("liveCommentsList").appendChild(item);
-      }
-    }
-
-    renderLikes();
-  </script>
 </body>
 <script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
 </html>
