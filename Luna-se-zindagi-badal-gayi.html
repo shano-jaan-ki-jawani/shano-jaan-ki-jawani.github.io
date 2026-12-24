@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script data-cfasync="false" src="https://afders.org/1/6428c13ee51a451d414ba722ae120e6e"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لُونا نے زندگی بدل گئی - شنو جان کی جوانی</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+    body {
+      margin: 0;
+      padding: 15px;
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+      text-align: center;
+    }
+    .main-card {
+      max-width: 750px;
+      margin: 0 auto;
+      background-color: #050505;
+      border: 2px solid #ff007f;
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 0 25px rgba(255, 0, 127, 0.25);
+    }
+    .thumb-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 2px solid #ff007f;
+      margin-bottom: 18px;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+    .story-title {
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: 700;
+      margin: 10px 0 15px 0;
+      line-height: 1.8;
+      text-shadow: 0 0 10px rgba(255, 0, 127, 0.6);
+    }
+    .like-btn {
+      background: linear-gradient(45deg, #ff007f, #ff0066);
+      color: #ffffff;
+      border: none;
+      padding: 10px 26px;
+      font-size: 18px;
+      font-weight: 700;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(255, 0, 127, 0.5);
+      margin-bottom: 25px;
+      font-family: inherit;
+      transition: transform 0.2s;
+    }
+    .like-btn:active {
+      transform: scale(0.95);
+    }
+    .story-content {
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 2.5;
+      text-align: center;
+      margin: 20px 0 35px 0;
+      padding: 10px;
+    }
+    .story-content p {
+      margin: 0 auto 30px auto;
+      max-width: 620px;
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 2.6;
+      text-align: center;
+    }
+    .comment-box {
+      background-color: #000000;
+      border: 2px solid #ff007f;
+      border-radius: 15px;
+      padding: 18px;
+      margin: 25px 0;
+      text-align: center;
+    }
+    .comment-heading {
+      color: #ff007f;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .live-comments {
+      margin-bottom: 15px;
+    }
+    .comment-item {
+      background-color: #0d0d0d;
+      border: 1px solid #ff0066;
+      border-radius: 12px;
+      padding: 12px 15px;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 2;
+    }
+    .comment-input {
+      width: 100%;
+      background-color: #0a0a0a;
+      border: 2px solid #ff007f;
+      border-radius: 12px;
+      padding: 12px;
+      color: #ffffff;
+      font-size: 17px;
+      font-family: inherit;
+      text-align: center;
+      outline: none;
+      -webkit-user-select: text;
+      user-select: text;
+    }
+    .telegram-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #0088cc, #00aaff);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      padding: 12px 32px;
+      border-radius: 50px;
+      margin: 15px 0 25px 0;
+      box-shadow: 0 0 15px rgba(0, 136, 204, 0.5);
+    }
+    .labels-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0 30px 0;
+    }
+    .pill-label {
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .lbl-1 { background-color: #ff007f; }
+    .lbl-2 { background-color: #9b00ff; }
+    .lbl-3 { background-color: #00b894; }
+    .lbl-4 { background-color: #e17055; }
+    .lbl-5 { background-color: #0984e3; }
+    .lbl-6 { background-color: #d63031; }
+    .lbl-7 { background-color: #e84393; }
+    .lbl-8 { background-color: #6c5ce7; }
+    .home-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #ffd700, #ffb700);
+      color: #000000;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      padding: 12px 35px;
+      border-radius: 50px;
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.5);
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" ondragstart="return false;">
+
+  <div class="main-card">
+    <div class="thumb-wrap">
+      <img src="file_00000000b0649211b1707dfcfcff7863.png" alt="لُونا نے زندگی بدل گئی" draggable="false">
+    </div>
+
+    <h1 class="story-title">لُونا نے زندگی بدل گئی</h1>
+
+    <button class="like-btn" onclick="addLike()">❤️ لائک (<span id="likeCount">142</span>)</button>
+
+    <div id="rawStory" style="display:none;">
+‎Luna se zindagi badal gayi
+‎
+‎میں کتیاں خرید کر گھر آیا اور میں نے کُتیاں کا نام لُونا رکھا
+‎اس
+‎لونا کو لیبراڈور کہتے ہیں۔
+‎لونا وائٹ لیبراڈور ریٹریور ہے، اس کو کریم لیبراڈور بھی کہتے ہیں 
+‎لُونا کی وہی نسل ہے جو بڑی، موٹی اور صحت مند ہوتی ہے رنگ سفید / کریم ہوتا ہے ناک کبھی
+‎گلابی، کبھی براؤن ہوتی ہے بہت شریف، وفادار اور کھانے کی شوقین ہوتی ہے
+‎لُونا ابھی کنواری تھی اور میں بہت زیادہ گرم بھی تھا 
+‎اور برسوں سوچا آج جا کر پورا ھونے والا تھا میرا ڈامبھا تو پھٹنے کو تھا 
+‎کے بس لُونا پر چڑھ جاؤں میں پہلے لُونا کو کھلایا پلایا لُونا کو بھی سمجھ آگئی کے اب صرف میں ھی اس کا سب کچھ ھوں
+‎لُونا کو اپنے بیڈ پر لایا میں اپنے کپڑے اتار کر لُونا کو پیار کرنے لگا لُونا کی پوندی میں انگلی کرنے لگا لُونا تو مست ھو گئی
+‎میں نے اپنے ڈامبھے پر 
+‎
+‎Dog Lick Treat / Lick Stick
+‎
+‎لگا کر لُونا کو اپنی طرف بلایا پہلی بار کا تھا ڈر بھی لگ رہا تھا کہیں ڈامبھا بھی نہ کھا جائے 
+‎مگر میں نے پہلے پوچھ لیا تھا کے کاٹتی تو نہیں ھے
+‎لُونا میرے پاس آئی اور میرے ڈامبھے کو چاٹنے لگی
+‎
+‎اُف میں کیا بتاؤں جو مجھے لذت مل رھی تھی جب ڈامبھے پر لُونا نے ڈوگ لِک سارا چاٹ لیا تو میں نے لونا کو بانہوں میں بھر کر پیار کرتے 
+‎لُونا کی پوندی میں انگلی کرنے لگا لونا مجھے اپنی زبان سے چاٹ 
+‎رھی تھی لُونا موٹی تازی تھی اور گرم گرم تھی مجھے بہت مزہ آرہا تھا میں بھی لونا کا منہ چوس رہا تھا 
+‎
+‎دوستو جب میں نے پہلی بار لونا کو دیکھا تو میں نے آہستہ سے اس کے سر پر ہاتھ پھیرا۔
+‎وہ چپ چاپ میری طرف دیکھنے لگی، جیسے وہ مجھے پہلے سے جانتی ہو۔
+‎تبھی میرے دل نے کہا، آج سے تمہارا نام لونا ہے، 
+‎
+‎میری لونا میں لُونو ہوں، اور آج سے تم میری لُونا ہو لونو کی لونا
+‎میں نے لوگوں سے سن رکھا تھا کہ سفید لیبراڈور جتنی وفادار ہوتی ہے، اتنی کوئی نسل نہیں ہوتی۔
+‎میرا دل تھا کہ میں بھی اس نسل کی ایک سفید کتیا لوں، اسے اپنے ہاتھوں سے پالوں۔
+‎پیار کروں پھر 
+‎ایک دن اچانک میری نظر لونا پر پڑی، بس وہیں میرا دل رک گیا، اور میں اپنی لونا کو گھر لے آیا۔
+‎
+‎لونا کے ساتھ مست تھا لونا کو سیدھا کیا لونا کی پوندی پنک تھی اور کنواری تھی پہلے میں نے لونا کی پوندی کو بہت چاٹتا رہا لونا مست پڑی تھی 
+‎میں تو مستی میں پاگل تھا لونا ھی میرا سب کچھ تھی میری پیاس کی پیاس بجھانے والی میری لونا 
+‎پہلی بار لونا کی پوندی چکھنے کا مزہ آیا کے میں تو بس مست ھو گیا لونا کی پوندی بہت گیلی تھی اور میں مستی میں لونا کی پوندی کو کھول کھول کر پیار کر رہا تھا 
+‎پھر لونا کی ٹھیک سے ٹانگیں کی اور لونا کی گیلی پوندی کے ہونٹوں میں اپنے تپش بھرے ڈامبھے کا سر مسلنے لگا سر اندر کرتا باہر نکالتا اندر کرتا
+‎لونا 
+‎مجھے چاٹنے لگی آدھا اندر چلا گیا میں لونا کا منہ چومتا مستی میں تھا 
+‎میری برداش ختم ھوئی تو میں نے ایک جھٹکا لگایا اور لونا کی پوندی میں اپنا ڈامبھا سارا اتار دیا لونا کی ہلکی سی چیخ نکلی 
+‎پھر مجھے چومنے لگی میں تو زبردست نودتا ھوا لونا کے ابھار کو چوستا چومتا
+‎میں نے جیسے لونا کی پوندی سے ڈامبھا نکالا تو لونا ڈامبھے کو پیار کرنے لگی پھر میرے آگے لیٹ گئی میں نے پورا ڈال کر زبردست نودا 
+‎ڈامبھا لونا کے آگے کیا لونا پیار کرنے لگی 
+‎میں لیٹ کر لونا کو اپنے اوپر کیا پوندی میں ڈامبھا ڈال کر نیچے سے نودتا لونا کو بول کر سیکھاتا ڈھام کو اوپر نیچے کرو
+‎میرا ڈامبھا آج بہت مزے میں تھا اس سے پہلے میں بہت مُٹھیں مار چُکا تھا اور جانوروں کی فلمیں بھی دیکھتا تھا 
+‎جانوروں میں مجھے کتیا 
+‎وائٹ لیبراڈور ریٹرو
+‎ھی پسند تھی آج لونا اور میں مستی میں ہیں پوندی مستی میں چاٹتا 
+‎لونا کو کرتے کرتے صبح ھو گئی ھم سو گئے اس کے بعد 
+‎
+‎جب میں آفس سے آتا لونا میرے سامنے الٹی ھو جاتی لونا کی مجھے یہ ادا بہت پسند تھی 
+‎میں بھی وھی ڈامبھا نکال کر اندر ڈال دیتا تھا یا پھر اٹھا کر یا خود ھم بیڈ پر شروع ھو جاتے 
+‎فارغ ھو کر ساتھ میں کھانا کھاتے اور پیار بھی کرتے
+‎میں ہر طریقے سے لونا کو نُدائی کرنے لگا اور ایک ہفتہ ھو گیا اب میرے لیئے میری لونا ھی سب کچھ تھی
+‎
+‎میں چاہتا تھا کہیں ھم ایک دوسرے کے جراثیم سے بمار نہ ھوں تو میں لونا کے ساتھ ڈاکٹر کے پاس آیا اور لونا کے ٹیسٹ کرانے کی بات کی اور
+‎ڈاکٹر سے کہا
+‎میں اور لونا ندائی کرتے ہیں
+‎مگر
+‎ڈاکٹر نے مجھے لونا کے علاج کی ہمیشہ کیلئے ایک مفت شرط بتائی
+‎ڈاکٹر نے مجھ سے میرے ڈامبھے کا سائز پوچھا میں نے بتایا کے میرا ڈامبھا نو انچ لمبا اور دو انچ موٹا ھے ٹائمنگ ایک گھنٹہ ھے تو
+‎ڈاکٹر کے منہ میں پانی آگیا ایسے لگا وہ تپش میں آگیا ھو
+‎ڈاکٹر
+‎نے کہا دیکھو لونو میں تمہاری لونا کا ایسا علاج کروں گا کے تم دونوں ایک دوسرے کے جراثیم سے بمار نہ ھوں
+‎لونو
+‎مجھے روز تم اپنے ڈامبھے سے کھیلنے دو مجھے اس میں فائیدہ لگا میں نے ہاں کر دی 
+‎مگر میں نے کہا روز نہیں مہنے میں ایک بار 
+‎ڈاکٹر 
+‎نے کہا ایک مہنہ نہیں چلو پھر مہنے میں چار بار میں 
+‎نے کہا مہنے میں چار بار نہیں یہ زیادہ ھو جائے گا
+‎ڈاکٹر نے کہا چلو پھر مہنے میں تین بار بس
+‎میں نے کہا تین نہیں مہنے میں صرف دو بار نہیں تو میں جاتا ھوں 
+‎کہا 
+‎اچھا ٹھیک ھے مہنے میں دو دن بہت ہیں 
+‎لیکن 
+‎ساری رات کا ھوگا پھر
+‎میں نے ہنس کر کہا ٹھیک ھے
+‎پھر
+‎کہا آج رات سے شروع کریں  میں نے کہا ٹھیک ھے 
+‎میں نے ایڈریس دیا کہا رات کو آؤں گا
+‎پھر کہا
+‎ڈامبھے کے بال صاف کر لینا میں نے کہا جب سے لونا میری زندگی میں آئی ھے تب سے میں ڈامبھے کو بالوں سے صاف رکھتا ھوں ڈاکٹر سے میں نے کہا ایسا کرنا تم اپنی ڈھام کے بال صاف کر لینا
+‎ڈاکٹر 
+‎ہنس کر کہتا ھے تم فکر نہ کرو میرا سارا جسم ریشم کی طرح ملائم ھے میں جسم کی بال نہیں رکھتا ھوں 
+‎پھر
+‎میں لونا کو گھر لایا کوئی پانچ بج رھے تھے لونا سے پیار کیا اور سمجھایا کے
+‎ڈاکٹر 
+‎آئے گا تم پریشان نہ کرنا ویسے بھی میری لونا بہت سمجھ دار ھے
+‎میرا ڈامبھا اب ایک انسان کیلئے پھٹا جا رہا تھا 
+‎
+‎ویسے بھی ڈاکٹر کلین شیپ تھا 
+‎
+‎رات کے 9 بج رھے تھے میں لونا کو خوش کر رہا پیار کر رہا تھا
+‎بیل بجی تو گیٹ کھولا آگے ڈاکٹر تھا 
+‎اسے اندر لایا ڈاکٹر تو ایسے جیسے مرا جا رہا تھا مدتوں سے پیاسا تھا
+‎پورے جسم سے  ہوس ٹپک رھی تھی ڈاکٹر سے
+‎
+‎میں تو پہلے ھی چڈی میں تھا ڈامبھا بھی آج صرف ڈاکٹر کیلئے پھٹا جا رہا 
+‎لونا سے کہا آج ہمیں ڈسٹرپ نہ کرنا 
+‎تمہاری علاج کیلئے سب کر رہا ھو
+‎ڈاکٹر 
+‎نے جب میری چڈی میں تپتے کھڑے ڈامبھے کو دیکھ کر پکڑ   کر لذت بھری ہلکی سی چیخ ماری کر کہا 
+‎آج بڑے سالوں کے بعد مزہ آئے گا
+‎میں 
+‎نے کہا آج مدتوں کا مزہ لوٹ لے
+‎ڈاکٹر سے میں نے کہا اتنی جلدی کیا ھے آرام سے مزے لو ساری رات پڑی ھے
+‎ڈاکٹر سے کہا تم پہلے اپنا جسم دیکھاؤ
+‎ڈاکٹر نے کہا روم میں چلیں میں نے کہا روم میں نہیں چلو چل کر ڈرائنگ روم میں چلیں 
+‎ڈاکٹر تو 
+‎میرے ڈامبھے کیلئے مرا جا رہا تھا اب سوچو میں کتیا لونا کو مزے سے کرتا ھوں
+‎ڈاکٹر 
+‎کا اب کیا حشر ھوگا یا ڈاکٹر کو سچ مزہ آئے گا
+‎
+‎میں صوفے پر بیٹھ گیا 
+‎ڈاکٹر 
+‎تو سیکس ناچ کرتا اپنی شرٹ اتار دی میرے ڈامبھے کو بھی سہلا لیتا جب شرٹ اتاری تو ایک بال بھی نہیں تھا 
+‎پھر اپنی پینٹ اتاری
+‎ڈاکٹر کی ڈھام کے موٹے ہیپ دیکھ کر موٹے ہیپ کو دبایا 
+‎پھر جب ڈاکٹر نے چڈی اتاری اف اتنی صاف اور بھاری ڈھام نے پاگل کر دیا 
+‎ڈاکٹر 
+‎بھی بےقابو ھو کر میرے ڈامبھے پر بیٹھ کر ہلنے لگا 
+‎میں نے ڈاکٹر کو بانہوں میں بھر کر ڈاکٹر کی کمر کو اپنے سینے سے دبا دیا 
+‎ڈاکٹر کے منہ میں منہ دیا 
+‎ھم مستی میں ھونٹ زبان چوس رھے تھے 
+‎ڈاکٹر نے کہا میری ساری باڈی پر اپنا تپتا ھوا ڈامبھا رگڑو اور اتارتے رھو
+‎میں نے کہا جیسے تم چاہتے ھو میں تمہیں دل سے تپش بھری لذت دوں گا 
+‎ڈاکٹر نے کہا مجھے تم اپنے ڈامبھے کا غلام بنالو
+‎
+‎
+‎میری گود میں جیسے بیٹھا تھا میں نے ڈاکٹر کو وھیں نیچے جھکا دیا اور ڈاکٹر کی ڈھام چاٹنے لگا 
+‎ڈاکٹر کی ڈھام کا سوراخ چھوٹا تھا 
+‎ڈاکٹر 
+‎مستی میں گرم سانسیں لے رہا تھا
+‎
+‎میں نے کہا ڈاکٹر سے تم ڈامبھے کے اتنے شوقین ھو 
+‎مگر تمہاری ڈھام کا سوراخ تنگ ھے
+‎ڈاکٹر نے کہا 
+‎میں برسوں سے پیاسا ھوں ڈامبھا ڈھام میں نہیں گیا اس لیئے تنگ ھے 
+‎میں 
+‎ڈاکٹر کی ڈھام کو زبان سے چاٹ رہا تھا تھوک ڈال کر کہتا
+‎ڈھام کو کھولو ڈاکٹر اپنی ڈھام کو کھولتا تو میں تھوک ڈالتا تو ڈاکٹر کی ڈھام کے سوراخ سے تھوک اندر اتر جاتا میں بیچ میں اپنی زبان ڈال کر دیواروں کو ٹکراتا 
+‎ڈاکٹر مستی میں میری تعریف کرتا کہا 
+‎ڈھام
+‎تنگ ھونے سے تمہارے تگڑے ڈامبھے کو شدت کی  کی لذت ملے گی 
+‎پھر کہا پہلے انگلی ڈال کر میری تپش بھری ڈھام کو نرم کرو
+‎پہلے میں نے کچھ دیر ایک انگلی ڈال کر تھوک ڈال کر کیا
+‎پھر دو انگلی ایک ساتھ مارنے لگا تھوک ڈال ڈال کر چاٹتا انگلی کرتا 
+‎ڈاکٹر تو لذت بھری تپش میں مگن تھا ظاہر ھے جب مدتوں تمہاری پیاس پوری ھوتی ھے تو انسان کیا ہر چیز بہت دل انجوائے کرتے ہیں 
+‎سچ میں مجھے بہت مزہ آرہا تھا 
+‎اس لیئے کے میں ایک انسان سے کر رہا ھوں وہ بھی میل مرد ھے
+‎انگلیوں سے  ڈاکٹر کی ڈھام کا سوراخ کھلا ھو کر بہت گیلی ھو گئی میرے تھوک اور زبان سے ڈاکٹر 
+‎نے لذت بھری سانسوں میں کہا 
+‎لونو میری جان اب اپنا تگڑا ڈامبھا میری ڈھام میں ڈال دے بہت تڑپ رھی ھے میری ڈھام تیرے ڈامبھے کو سمانے کیلئے 
+‎ڈاکٹر کی موٹی ڈھام ایک دم جہنم کا دروازا تھی 
+‎اور مجھے پار جانا تھا 
+‎مستی میں ڈاکٹر کی ڈھام کے سوراخ میں سَر اندر باہر کرنے لگا
+‎ڈاکٹر 
+‎لذت بھری سانسوں میں التجاء کی کہا لونو آج مجھے بچپن کا درد یاد دلا دے ایک جھٹکے میں نے سارا اتار دے میں نے کہا 
+‎ڈاکٹر تم خوش ھو جاؤ کے تم مجھے پسند آگئے ھو
+‎ڈاکٹر نے کہا اُف میرا نصیب اچھا ھو گیا 
+‎اس سے پہلے ڈاکٹر کچھ کہتا میں نے ایک ھی جھٹکے سے اپنا نو انچ لمبا دو انچ موٹا ڈامبھے کا سر ڈامبھے سے بھی موٹا ایک دم اتار دیا 
+‎ڈاکٹر کی چیخ میں یہی نکلا 
+‎آہ مزہ گیا 
+‎میں اپنی مستی نودے نودے جا رہا تھا 
+‎ڈاکٹر مستی کہتا جھٹکے مارو بےدردی سے نودو ہیپ پر تھپڑ مارو لال کر دو میں غلام ھوں تمہارا
+‎ڈاکٹر کی ڈھام میں اتنی لذت بھری تھی کے کچھ دیر بعد ڈاکٹر نے کہا میری جان اپنا ڈامبھا نکال کر میری ڈھام کا نظارہ کرو تمہیں چس آجائے گی
+‎میں نے ڈاکٹر کی ڈھام سے ڈامبھا نکال کر دیکھا تو ڈھام کا سوراخ میرے ڈامبھے کے سائز جتنا کھلا تھا اندر کا لال پنک گوشت صاف نظر آرہا تھا 
+‎اُف
+‎میں نے سوراخ میں زبان ڈال کر گھمانے لگا ڈھام کے سوراخ کو تھوک سے بھر دیا پھر ڈامبھا ڈال کر ایسی ندائی کی 
+‎ڈاکٹر لذت بھری چیخیں نکالتا مجھے میری تعریف کر رہا تھا 
+‎مجھے ڈاکٹر کی ڈھام بہت پسند آئی
+‎میں نے شروع میں جیسے ڈاکٹر کو جھکایا تھا میں صوفے پر تھا ڈاکٹر صوفے کے نچے جھکا ھوا ھے ڈھام اوپر تھی بلکل میرے ڈامبھے کے پاس میں زبردست ندائی کی 
+‎ایک گھنٹے سے اوپر ھو گیا آخر میرے ڈامبھے کا گرم گرم رس ڈاکٹر کی ڈھام میں نکل گیا  ڈاکٹر نے کہا تیرا رس مجھے نکلتا ھوا محسوس ھو رہا ھے 
+‎اسے میں پینا چاہتا ھوں 
+‎میں نے کہا ہاں وہ روم میں لونا کے ساتھ 
+‎ڈاکٹر نے کہا ٹھیک ھے 
+‎کچھ دیر ڈاکٹر نے یہ کہے کر ڈامبھا تو چوس لوں کچھ دیر چوسا پھر ھم نے کپڑے نہیں پہنے کیونکہ ھم دو تھے اور لونا تھی
+‎ڈاکٹر نے کہا تم میرے ہاتھ کی چائے پیو ساتھ میں رومانس کرتے رہو
+‎اور کچن میں بہت مزہ آیا میں نے ڈاکٹر کا ڈامبھا بھی کھڑا کر دیا مٹھیں مار مار کر تاکہ ڈاکٹر فل مستی میرے ڈامبھے کو مست کرے ڈاکٹر بھی مجھے پسند آگیا 
+‎چائے پی کر ھم بیڈ روم پر آئے لونا بھی آگئی ڈاکٹر میرا ڈامبھا چوسنے میں مست ھو گیا 
+‎میں لونا کی پوندی چاٹنے لگا کیونکہ لونا کی پوندی تڑپ رھی تھی کیونکہ آج ڈاکٹر کی ڈامبھے پر حکومت تھی وہ بھی میری پیاری لونا کی ہمارے علاج کی وجہ سے
+‎لیکن ڈاکٹر کے ساتھ آج پتا چلا سودا گھاٹے کا نہیں ھوا 
+‎آخر ایک گھنٹے بعد میرے ڈامبھے کا سارا رس ڈاکٹر کے منہ میں نکلا سارا رس نگل کر 
+‎کہا بہت طاقتور اور لذیذ ھے
+‎پھر ہر اسٹائل سے ڈاکٹر کو خوش کیا
+‎رات کے نو بجے سے لے کر صبح کے دس بجے تک ڈاکٹر میرے ڈامبھے سے کھیلتا رہا پھر گھر چلا گیا 
+‎میں لونا کو نود کر سو گیا
+‎تین دن بعد میں نے ڈاکٹر سے کہا میرا ڈامبھا تمہارے لیئے پھٹ رہا ھے بچارہ اپنی کلک سے آیا 
+‎ھم ندائی کرنے لگے ڈاکٹر نے کہا تم میری بیٹی سے شادی کر لو میں نے کہا ٹھیک ھے
+‎جب میں ان کے گھر گیا تو ڈاکٹر کی بیوی تو پٹاخا تھی میری نظر پڑی ڈاکٹر کی بیوی نے مجھے دیکھ کر اپنے ھونٹوں کو دانتوں میں دبایا 
+‎میں سمجھ گیا ڈاکٹر کی بیوی شوقین ھے میں نے ہوا میں چما کیا وہ مسکرا گئی ڈاکٹر کی بیٹی بھی خوبصورتی میں کم نہیں تھی
+‎مجھے دیکھ کر لٹو ھو گئی دوسرے دن مجھے ڈاکٹر کی بیوی کی کال آئی ندائی کا کہا میں کسی جگہ ملنے کو کہا وہاں سے میں گھر لایا 
+‎ڈاکٹر کی بیوی نے کہا میرا شوہر
+‎تمہاری بہت تعریف کرتا ھے ایک گھنٹہ کہتا ھے ڈاکٹر کے منہ میں پانی آجاتا ھے اور ھم اتنے مست ھوئے کے کپڑے اتار ایک جان ھو گئے ھونے والی ساس تھی ساس نے لُونا کو دیکھ کے کہا لگتا ھے لونا بھی تیرا لیئے بغیر نہیں رھے پاتی میں نے بتا دیا لونا میری پہلی بیوی ھے 
+‎بارہ بجے ھم شروع ھوئے رات کے آٹھ بج گئے  میں نے ھونے والی ساس کو گھر چھوڑنے آیا 
+‎ڈاکٹر کی بیٹی ندائی کا بولنے لگی
+‎رات بھر کریں گے ڈاکٹر اور اس کی بیوی نے کہا چلی جا ابھی ھم باہر تھے 
+‎تو بولی ممی بول رھی تھی لونا تمہاری بیوی ھے سب کچھ کرتے ھو میں نے کہا ہاں لونا کی دیکھ بھال اچھے سے ھوتی ھے
+‎لونا کو دیکھا ہمارے ساتھ لونا بھی مل گئی ڈاکٹر کی بیٹی لونا کی چوسنے لگی
+‎
+‎پارٹ کیلئے کمنٹ کریں تاکہ میں اگلا پارٹ شیئر کر سکوں اپنا خیال رکھنا بائے
+    </div>
+
+    <div id="formattedStory" class="story-content"></div>
+
+    <div class="comment-box">
+      <div class="comment-heading">💬 لائیو کمنٹس</div>
+      <div class="live-comments" id="commentList">
+        <div class="comment-item">دوستو بہت ہی زبردست آغاز ہے، اگلی قسط کا انتظار رھے گا</div>
+      </div>
+      <input type="text" id="commentInput" class="comment-input" placeholder="اپنا کمنٹ لکھیں اور Enter دبائیں..." onkeypress="postComment(event)">
+    </div>
+
+    <a href="https://t.me" target="_blank" class="telegram-btn">✈️ Join Telegram</a>
+
+<div style="background:#000; border:2px solid #ff0066; border-radius:15px; padding:16px; margin-top:35px;">
+  <p style="color:gold; text-align:center; font-weight:bold; font-size:18px; margin:0 0 14px 0;">📚 مزید کہانیاں پڑھیں</p>
+  
+  <div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:9px; line-height:36px;">
+
+<a href="https://shano-jaan-ki-jawani.github.io/wao-ya-to-asili-lagta-he.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">واؤ یہ تو اصلی لگتا ھے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/rasm-ka-ek-atot-bandhan.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:5px;">رسم کا ایک اٹوٹ بندھن</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/gaon-ki-saqt-garmi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گاؤں کی سخت گرمی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/khud-ko-barbad-kar-diya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں نے خود کو برباد کر دیا</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/meri-zandgi-ki-nayi-sabah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری زندگی کی نئی صُبح</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ashesh-ki-ek-adat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اشیش کی ایک عادت تھی</a>
+    <a href="https://shano-jaan-ki-jawani.github.io/ajeeb-sa-khuf-or-kashash.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">عجیب سا خوف اور کشش</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ameron-min-shadi.html" style="background:#111; color:#ffcc99; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">امیروں میں شادی</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/ek-din-papa-ghar-aaye.html" style="background:#111; color:#99ff99; border:1px solid #00c853; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ایک دن پاپا گھر آئے</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/padosiyon-ka-khayal-rakhana-chahiye.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پڑوسیوں کا خیال رکھنا چاہیے</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Ab-Ja-Kar-Pata-Chala-Sakoon-Ka.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">اب جاکر پتا چلا سکون کا</a>
+<a href="https://shano-jaan-ki-jawani.github.io/wah-ek-anokh-raat-thi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ ایک انکھوکی رات تھی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/chaht-ki-tamana-pori-hoi.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">چاہت کی تمنّا پوری ھوئی</a>
+<a href="https://shano-jaan-ki-jawani.github.io/trin-ka-wuh-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ٹرین کا وہ سفر</a>
+<a href="https://shano-jaan-ki-jawani.github.io/Bhai-ke-sath-devar-ne-dekh-liya.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">بھائی کے ساتھ دیور نے دیکھ لیا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/tanhi-ka-safar-or-adhora-lmas.html" style="background:#111; color:#80d8ff; border:1px solid #2979ff; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">تنہائی کا سفر اور ادھورا لمس</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/doctor-sufra-or-zuba.html" style="background:#111; color:#ffff99; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">ڈاکٹر صُفرا اور زُوبا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/meri-sahali-ka-cut-beta.html" style="background:#111; color:#ffb3ff; border:1px solid #d500f9; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میری سہیلی کا کیوٹ بیٹا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/maya-prakash-aur-main.html" style="background:#111; color:#99ffff; border:1px solid #00bfa5; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">مایا پرکاش اور میں</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/damad-ki-parm-para.html" style="background:#111; color:gold; border:1px solid gold; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">داماد کی پرم پرا</a>
+
+    <a href="https://shano-jaan-ki-jawani.github.io/papa-ke-guzarne-ke-baad.html" style="background:#111; color:#ff8a80; border:1px solid #ff3d00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">پاپا کے گزرنے کے بعد</a>
+<a href="https://shano-jaan-ki-jawani.github.io/ek-posheedah-khuahish.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 16px; border-radius:22px; text-decoration:none; font-size:14px; display:inline-block; margin:4px;">ایک پوشیدہ خواہش</a>
+<a href="https://shano-jaan-ki-jawani.github.io/talaq-ke-bad-min-ghar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">طلاق کے بعد میں گھر آگئی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/muhabbat-or-lazzat-ka-safar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">محبت اور لذت کا سفر</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/Woh-Raat-Nahi-Bhooli.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">وہ رات نہیں بھولی</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/ghar-ka-khufiya-rishtah.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">گھر کا خفیہ رشتہ</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/mere-ishq-ki-dastan.html" style="background:#111; color:#ffcc00; border:1px solid #ffcc00; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:15px; font-weight:bold;">میرے عشق کی داستان</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/shehr-ki-wah-raatin.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">شہر کی وہ راتیں</a>
+
+<a href="https://shano-jaan-ki-jawani.github.io/min-patni-thi-magar.html" style="background:#111; color:#ff99cc; border:1px solid #ff0066; padding:7px 15px; border-radius:22px; text-decoration:none; font-size:14px;">میں پتنی تھی مگر</a>
+
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a href="https://shano-jaan-ki-jawani.github.io/" style="background:gold; color:#000; padding:10px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px; display:inline-block;">🏠 ہوم پیج</a>
+  </div>
+</div>
+    <div class="labels-container">
+      <a href="index.html" class="pill-label lbl-1">شنو جان کی جوانی</a>
+      <a href="index.html" class="pill-label lbl-2">رومانوی کہانیاں</a>
+      <a href="index.html" class="pill-label lbl-3">گھریلو راز</a>
+      <a href="index.html" class="pill-label lbl-4">سچی کہانیاں</a>
+      <a href="index.html" class="pill-label lbl-5">مکمل اقساط</a>
+      <a href="index.html" class="pill-label lbl-6">جذباتی داستان</a>
+      <a href="index.html" class="pill-label lbl-7">نئی اپڈیٹ</a>
+      <a href="index.html" class="pill-label lbl-8">سپیشل ایڈیشن</a>
+    </div>
+
+    <a href="index.html" class="home-btn">🏠 ہوم پیج</a>
+  </div>
+
+  <script>
+    (function autoParagraphFilter() {
+      const rawText = document.getElementById('rawStory').innerText.trim();
+      const container = document.getElementById('formattedStory');
+      const sentences = rawText
+        .split(/(?<=[۔!\?\n])\s+/)
+        .map(s => s.trim())
+        .filter(s => s.length > 0);
+
+      let currentChunk = [];
+      let wordCounter = 0;
+      const targetWordsForTenLines = 110;
+
+      sentences.forEach((sentence, idx) => {
+        currentChunk.push(sentence);
+        wordCounter += sentence.split(/\s+/).length;
+
+        if (wordCounter >= targetWordsForTenLines || idx === sentences.length - 1) {
+          const p = document.createElement('p');
+          p.innerText = currentChunk.join(' ');
+          container.appendChild(p);
+          currentChunk = [];
+          wordCounter = 0;
+        }
+      });
+    })();
+
+    let liked = false;
+    function addLike() {
+      const countEl = document.getElementById('likeCount');
+      let current = parseInt(countEl.innerText, 10);
+      if (!liked) {
+        countEl.innerText = current + 1;
+        liked = true;
+      }
+    }
+
+    function postComment(e) {
+      if (e.key === 'Enter') {
+        const input = document.getElementById('commentInput');
+        const text = input.value.trim();
+        if (text !== '') {
+          const div = document.createElement('div');
+          div.className = 'comment-item';
+          div.innerText = text;
+          document.getElementById('commentList').appendChild(div);
+          input.value = '';
+        }
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's', 'a', 'p'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+<script data-cfasync="false" src="https://bicea.org/14/d2c0f24bfdd5aa6bddd5698bec186a27"></script>
+</html>
